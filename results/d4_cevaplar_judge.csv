@@ -1,0 +1,1201 @@
+q_id,condition,video_id,question,answer,qtype,ret_rank,pred,exact,contains,lemma,judge
+0,videosuz,video8324,what preforms a song on stage?,band,what,4,Singer,0.0,0.0,0.0,0.0
+0,dogru_video,video8324,what preforms a song on stage?,band,what,4,three people,0.0,0.0,0.0,0.0
+0,top1,video8324,what preforms a song on stage?,band,what,4,band,1.0,1.0,1.0,1.0
+0,top3,video8324,what preforms a song on stage?,band,what,4,band,1.0,1.0,1.0,1.0
+1,videosuz,video8826,who is a girl talking about?,celebrity,who,74,The girl is talking about herself.,0.0,0.0,0.0,0.0
+1,dogru_video,video8826,who is a girl talking about?,celebrity,who,74,laura,0.0,0.0,0.0,0.0
+1,top1,video8826,who is a girl talking about?,celebrity,who,74,Jancis Robinson,0.0,0.0,0.0,0.0
+1,top3,video8826,who is a girl talking about?,celebrity,who,74,Jancis Robinson,0.0,0.0,0.0,0.0
+2,videosuz,video7500,what are some people playing?,soccer,what,3,Games,0.0,0.0,0.0,0.0
+2,dogru_video,video7500,what are some people playing?,soccer,what,3,soccer,1.0,1.0,1.0,1.0
+2,top1,video7500,what are some people playing?,soccer,what,3,soccer,1.0,1.0,1.0,1.0
+2,top3,video7500,what are some people playing?,soccer,what,3,soccer,1.0,1.0,1.0,1.0
+3,videosuz,video8668,who appears to have been injured on the play although he s trying to shake it off?,basketball,who,2,Bryant,0.0,0.0,0.0,0.0
+3,dogru_video,video8668,who appears to have been injured on the play although he s trying to shake it off?,basketball,who,2,player in green jersey,0.0,0.0,0.0,0.0
+3,top1,video8668,who appears to have been injured on the play although he s trying to shake it off?,basketball,who,2,boy in white shirt,0.0,0.0,0.0,0.0
+3,top3,video8668,who appears to have been injured on the play although he s trying to shake it off?,basketball,who,2,player in white jersey,0.0,0.0,0.0,0.0
+4,videosuz,video7710,what highlight video?,basketball,what,469,highlight reel,0.0,0.0,0.0,1.0
+4,dogru_video,video7710,what highlight video?,basketball,what,469,nba all star,0.0,0.0,0.0,0.0
+4,top1,video7710,what highlight video?,basketball,what,469,save the earth,0.0,0.0,0.0,0.0
+4,top3,video7710,what highlight video?,basketball,what,469,video 2,0.0,0.0,0.0,0.0
+5,videosuz,video8244,what is a person doing?,walk,what,1,standing,0.0,0.0,0.0,0.0
+5,dogru_video,video8244,what is a person doing?,walk,what,1,walking,0.0,0.0,1.0,1.0
+5,top1,video8244,what is a person doing?,walk,what,1,walking,0.0,0.0,1.0,1.0
+5,top3,video8244,what is a person doing?,walk,what,1,walking,0.0,0.0,1.0,1.0
+6,videosuz,video8911,what is controlling a mans hand?,brain,what,2,Brain,1.0,1.0,1.0,1.0
+6,dogru_video,video8911,what is controlling a mans hand?,brain,what,2,robot,0.0,0.0,0.0,0.0
+6,top1,video8911,what is controlling a mans hand?,brain,what,2,robot,0.0,0.0,0.0,0.0
+6,top3,video8911,what is controlling a mans hand?,brain,what,2,robot,0.0,0.0,0.0,0.0
+7,videosuz,video8489,who is explaining in a foreign language how to make buttered shrimp?,someone,who,9,Chef,0.0,0.0,0.0,0.0
+7,dogru_video,video8489,who is explaining in a foreign language how to make buttered shrimp?,someone,who,9,no one,0.0,0.0,0.0,0.0
+7,top1,video8489,who is explaining in a foreign language how to make buttered shrimp?,someone,who,9,man,0.0,0.0,0.0,0.0
+7,top3,video8489,who is explaining in a foreign language how to make buttered shrimp?,someone,who,9,no one,0.0,0.0,0.0,0.0
+8,videosuz,video7366,what is a person doing?,play,what,117,standing,0.0,0.0,0.0,0.0
+8,dogru_video,video7366,what is a person doing?,play,what,117,playing minecraft,0.0,0.0,1.0,0.0
+8,top1,video7366,what is a person doing?,play,what,117,playing game,0.0,0.0,1.0,0.0
+8,top3,video7366,what is a person doing?,play,what,117,playing video game,0.0,0.0,1.0,0.0
+9,videosuz,video7829,what is the women doing?,explain,what,1,sitting,0.0,0.0,0.0,0.0
+9,dogru_video,video7829,what is the women doing?,explain,what,1,presenting,0.0,0.0,0.0,0.0
+9,top1,video7829,what is the women doing?,explain,what,1,presenting,0.0,0.0,0.0,0.0
+9,top3,video7829,what is the women doing?,explain,what,1,presenting,0.0,0.0,0.0,0.0
+10,videosuz,video9829,what are some guys doing?,stand,what,3,various activities,0.0,0.0,0.0,0.0
+10,dogru_video,video9829,what are some guys doing?,stand,what,3,standing,0.0,0.0,1.0,1.0
+10,top1,video9829,what are some guys doing?,stand,what,3,playing piano,0.0,0.0,0.0,0.0
+10,top3,video9829,what are some guys doing?,stand,what,3,standing,0.0,0.0,1.0,1.0
+11,videosuz,video8247,what is a man doing?,explain,what,12,standing,0.0,0.0,0.0,0.0
+11,dogru_video,video8247,what is a man doing?,explain,what,12,thawing food,0.0,0.0,0.0,0.0
+11,top1,video8247,what is a man doing?,explain,what,12,cooking,0.0,0.0,0.0,0.0
+11,top3,video8247,what is a man doing?,explain,what,12,cooking,0.0,0.0,0.0,0.0
+12,videosuz,video7693,what is a pair of hands doing?,play,what,1,holding something,0.0,0.0,0.0,0.0
+12,dogru_video,video7693,what is a pair of hands doing?,play,what,1,holding a rubik's cube,0.0,0.0,0.0,0.0
+12,top1,video7693,what is a pair of hands doing?,play,what,1,holding a rubik's cube,0.0,0.0,0.0,0.0
+12,top3,video7693,what is a pair of hands doing?,play,what,1,holding rubik's cube,0.0,0.0,0.0,0.0
+13,videosuz,video9823,what is there are teams of men doing?,play,what,1,building,0.0,0.0,0.0,0.0
+13,dogru_video,video9823,what is there are teams of men doing?,play,what,1,playing soccer,0.0,0.0,1.0,0.0
+13,top1,video9823,what is there are teams of men doing?,play,what,1,playing soccer,0.0,0.0,1.0,0.0
+13,top3,video9823,what is there are teams of men doing?,play,what,1,playing soccer,0.0,0.0,1.0,0.0
+14,videosuz,video8056,what is a video about doing?,cook,what,1,showing something,0.0,0.0,0.0,0.0
+14,dogru_video,video8056,what is a video about doing?,cook,what,1,cooking,0.0,0.0,1.0,1.0
+14,top1,video8056,what is a video about doing?,cook,what,1,cooking,0.0,0.0,1.0,1.0
+14,top3,video8056,what is a video about doing?,cook,what,1,cooking,0.0,0.0,1.0,1.0
+15,videosuz,video8910,who is making a pizza step by step?,someone,who,2,Chef,0.0,0.0,0.0,0.0
+15,dogru_video,video8910,who is making a pizza step by step?,someone,who,2,person,0.0,0.0,0.0,1.0
+15,top1,video8910,who is making a pizza step by step?,someone,who,2,person,0.0,0.0,0.0,1.0
+15,top3,video8910,who is making a pizza step by step?,someone,who,2,person,0.0,0.0,0.0,1.0
+16,videosuz,video9699,what does a person pour some liquid into?,beaker,what,5,container,0.0,0.0,0.0,1.0
+16,dogru_video,video9699,what does a person pour some liquid into?,beaker,what,5,graduated cylinder,0.0,0.0,0.0,1.0
+16,top1,video9699,what does a person pour some liquid into?,beaker,what,5,beaker,1.0,1.0,1.0,1.0
+16,top3,video9699,what does a person pour some liquid into?,beaker,what,5,glass,0.0,0.0,0.0,0.0
+17,videosuz,video9036,what s a fire department wan two children with red cap are trying to get in the van?,truck,what,1,firefighters,0.0,0.0,0.0,0.0
+17,dogru_video,video9036,what s a fire department wan two children with red cap are trying to get in the van?,truck,what,1,fire department,0.0,0.0,0.0,0.0
+17,top1,video9036,what s a fire department wan two children with red cap are trying to get in the van?,truck,what,1,fire department,0.0,0.0,0.0,0.0
+17,top3,video9036,what s a fire department wan two children with red cap are trying to get in the van?,truck,what,1,fire department,0.0,0.0,0.0,0.0
+18,videosuz,video7844,how many men are looking at a blue body of water?,two,how,1,0,0.0,0.0,0.0,0.0
+18,dogru_video,video7844,how many men are looking at a blue body of water?,two,how,1,2,0.0,0.0,0.0,1.0
+18,top1,video7844,how many men are looking at a blue body of water?,two,how,1,2,0.0,0.0,0.0,1.0
+18,top3,video7844,how many men are looking at a blue body of water?,two,how,1,2,0.0,0.0,0.0,1.0
+19,videosuz,video7351,what is a man doing?,interact,what,50,standing,0.0,0.0,0.0,0.0
+19,dogru_video,video7351,what is a man doing?,interact,what,50,dancing,0.0,0.0,0.0,0.0
+19,top1,video7351,what is a man doing?,interact,what,50,dancing,0.0,0.0,0.0,0.0
+19,top3,video7351,what is a man doing?,interact,what,50,shaking head,0.0,0.0,0.0,0.0
+20,videosuz,video8490,what pictures with explosions?,war,what,1,Explosion scenes,0.0,0.0,0.0,0.0
+20,dogru_video,video8490,what pictures with explosions?,war,what,1,two,0.0,0.0,0.0,0.0
+20,top1,video8490,what pictures with explosions?,war,what,1,two,0.0,0.0,0.0,0.0
+20,top3,video8490,what pictures with explosions?,war,what,1,video 1,0.0,0.0,0.0,0.0
+21,videosuz,video9237,who is walking down the hall?,girl,who,1,person,0.0,0.0,0.0,1.0
+21,dogru_video,video9237,who is walking down the hall?,girl,who,1,woman,0.0,0.0,0.0,1.0
+21,top1,video9237,who is walking down the hall?,girl,who,1,woman,0.0,0.0,0.0,1.0
+21,top3,video9237,who is walking down the hall?,girl,who,1,man,0.0,0.0,0.0,0.0
+22,videosuz,video8751,what does an overview of a very beautiful and scrumptious looking sizzling in a pan?,dish,what,38,Sizzling delight,0.0,0.0,0.0,0.0
+22,dogru_video,video8751,what does an overview of a very beautiful and scrumptious looking sizzling in a pan?,dish,what,38,fish stew,0.0,0.0,0.0,0.0
+22,top1,video8751,what does an overview of a very beautiful and scrumptious looking sizzling in a pan?,dish,what,38,sizzling in a pan,0.0,0.0,0.0,0.0
+22,top3,video8751,what does an overview of a very beautiful and scrumptious looking sizzling in a pan?,dish,what,38,Video 2,0.0,0.0,0.0,0.0
+23,videosuz,video7028,who sings out a man?,singer,who,16,Beyoncé,0.0,0.0,0.0,0.0
+23,dogru_video,video7028,who sings out a man?,singer,who,16,james bond,0.0,0.0,0.0,0.0
+23,top1,video7028,who sings out a man?,singer,who,16,james dean moore,0.0,0.0,0.0,0.0
+23,top3,video7028,who sings out a man?,singer,who,16,Video 2,0.0,0.0,0.0,0.0
+24,videosuz,video9405,what is a citywide celebration doing?,involve,what,1,Celebrating citywide events,0.0,0.0,0.0,0.0
+24,dogru_video,video9405,what is a citywide celebration doing?,involve,what,1,nothing,0.0,0.0,0.0,0.0
+24,top1,video9405,what is a citywide celebration doing?,involve,what,1,nothing,0.0,0.0,0.0,0.0
+24,top3,video9405,what is a citywide celebration doing?,involve,what,1,nothing,0.0,0.0,0.0,0.0
+25,videosuz,video7730,what is models doing?,walk,what,3,learning,0.0,0.0,0.0,0.0
+25,dogru_video,video7730,what is models doing?,walk,what,3,walking,0.0,0.0,1.0,1.0
+25,top1,video7730,what is models doing?,walk,what,3,walking,0.0,0.0,1.0,1.0
+25,top3,video7730,what is models doing?,walk,what,3,walking,0.0,0.0,1.0,1.0
+26,videosuz,video8069,what shows mtv logo on moon?,video,what,4,none,0.0,0.0,0.0,0.0
+26,dogru_video,video8069,what shows mtv logo on moon?,video,what,4,mtv music television,0.0,0.0,0.0,0.0
+26,top1,video8069,what shows mtv logo on moon?,video,what,4,nothing,0.0,0.0,0.0,0.0
+26,top3,video8069,what shows mtv logo on moon?,video,what,4,none,0.0,0.0,0.0,0.0
+27,videosuz,video9027,what are a group of young people doing?,play,what,52,partying,0.0,0.0,0.0,0.0
+27,dogru_video,video9027,what are a group of young people doing?,play,what,52,standing,0.0,0.0,0.0,0.0
+27,top1,video9027,what are a group of young people doing?,play,what,52,dancing,0.0,0.0,0.0,0.0
+27,top3,video9027,what are a group of young people doing?,play,what,52,dancing,0.0,0.0,0.0,0.0
+28,videosuz,video7146,what is sliding down a flight of stairs?,dog,what,1,Dangerous behavior,0.0,0.0,0.0,0.0
+28,dogru_video,video7146,what is sliding down a flight of stairs?,dog,what,1,dog,1.0,1.0,1.0,1.0
+28,top1,video7146,what is sliding down a flight of stairs?,dog,what,1,dog,1.0,1.0,1.0,1.0
+28,top3,video7146,what is sliding down a flight of stairs?,dog,what,1,dog,1.0,1.0,1.0,1.0
+29,videosuz,video7168,what is a man throwing through a ring?,football,what,144,A ring toss game,0.0,0.0,0.0,0.0
+29,dogru_video,video7168,what is a man throwing through a ring?,football,what,144,ball,0.0,0.0,0.0,0.0
+29,top1,video7168,what is a man throwing through a ring?,football,what,144,ball,0.0,0.0,0.0,0.0
+29,top3,video7168,what is a man throwing through a ring?,football,what,144,ball,0.0,0.0,0.0,0.0
+30,videosuz,video8254,who gives a review of the movie doodle bug?,woman,who,5,no review,0.0,0.0,0.0,0.0
+30,dogru_video,video8254,who gives a review of the movie doodle bug?,woman,who,5,cinefix,0.0,0.0,0.0,0.0
+30,top1,video8254,who gives a review of the movie doodle bug?,woman,who,5,woman in purple shirt,0.0,1.0,1.0,0.0
+30,top3,video8254,who gives a review of the movie doodle bug?,woman,who,5,none,0.0,0.0,0.0,0.0
+31,videosuz,video8678,who is shown walking anked into the ocean?,woman,who,1,Dory,0.0,0.0,0.0,0.0
+31,dogru_video,video8678,who is shown walking anked into the ocean?,woman,who,1,woman,1.0,1.0,1.0,1.0
+31,top1,video8678,who is shown walking anked into the ocean?,woman,who,1,woman,1.0,1.0,1.0,1.0
+31,top3,video8678,who is shown walking anked into the ocean?,woman,who,1,woman,1.0,1.0,1.0,1.0
+32,videosuz,video8572,what is a man in a pit of cobras with a blue cloth doing?,smack,what,1,performing cobra dance,0.0,0.0,0.0,0.0
+32,dogru_video,video8572,what is a man in a pit of cobras with a blue cloth doing?,smack,what,1,dancing,0.0,0.0,0.0,0.0
+32,top1,video8572,what is a man in a pit of cobras with a blue cloth doing?,smack,what,1,dancing,0.0,0.0,0.0,0.0
+32,top3,video8572,what is a man in a pit of cobras with a blue cloth doing?,smack,what,1,covering cobra with cloth,0.0,0.0,0.0,0.0
+33,videosuz,video9576,what scene little boys inside water flowing inside forest displaying on screen?,movie,what,1,No such scene exists.,0.0,0.0,0.0,0.0
+33,dogru_video,video9576,what scene little boys inside water flowing inside forest displaying on screen?,movie,what,1,no,0.0,0.0,0.0,0.0
+33,top1,video9576,what scene little boys inside water flowing inside forest displaying on screen?,movie,what,1,no,0.0,0.0,0.0,0.0
+33,top3,video9576,what scene little boys inside water flowing inside forest displaying on screen?,movie,what,1,Video 1,0.0,0.0,0.0,0.0
+34,videosuz,video9577,who is sitting on a horse?,girl,who,2,King Arthur,0.0,0.0,0.0,0.0
+34,dogru_video,video9577,who is sitting on a horse?,girl,who,2,girl,1.0,1.0,1.0,1.0
+34,top1,video9577,who is sitting on a horse?,girl,who,2,no one,0.0,0.0,0.0,0.0
+34,top3,video9577,who is sitting on a horse?,girl,who,2,jockey,0.0,0.0,0.0,0.0
+35,videosuz,video8792,what is a girl doing?,talk,what,2,standing,0.0,0.0,0.0,0.0
+35,dogru_video,video8792,what is a girl doing?,talk,what,2,singing,0.0,0.0,0.0,0.0
+35,top1,video8792,what is a girl doing?,talk,what,2,singing,0.0,0.0,0.0,0.0
+35,top3,video8792,what is a girl doing?,talk,what,2,singing,0.0,0.0,0.0,0.0
+36,videosuz,video7410,what is guy in suit and tie doing?,talk,what,1,walking,0.0,0.0,0.0,0.0
+36,dogru_video,video7410,what is guy in suit and tie doing?,talk,what,1,speaking,0.0,0.0,0.0,1.0
+36,top1,video7410,what is guy in suit and tie doing?,talk,what,1,speaking,0.0,0.0,0.0,1.0
+36,top3,video7410,what is guy in suit and tie doing?,talk,what,1,speaking,0.0,0.0,0.0,1.0
+37,videosuz,video9325,what is a man doing?,drive,what,6,standing,0.0,0.0,0.0,0.0
+37,dogru_video,video9325,what is a man doing?,drive,what,6,driving,0.0,0.0,1.0,1.0
+37,top1,video9325,what is a man doing?,drive,what,6,driving,0.0,0.0,1.0,1.0
+37,top3,video9325,what is a man doing?,drive,what,6,driving,0.0,0.0,1.0,1.0
+38,videosuz,video8025,what is a man stands in a rowboat doing?,wear,what,1,rowing,0.0,0.0,0.0,0.0
+38,dogru_video,video8025,what is a man stands in a rowboat doing?,wear,what,1,fishing,0.0,0.0,0.0,0.0
+38,top1,video8025,what is a man stands in a rowboat doing?,wear,what,1,fishing,0.0,0.0,0.0,0.0
+38,top3,video8025,what is a man stands in a rowboat doing?,wear,what,1,fishing,0.0,0.0,0.0,0.0
+39,videosuz,video9304,who is singing?,kid,who,13,Singer,0.0,0.0,0.0,0.0
+39,dogru_video,video9304,who is singing?,kid,who,13,no one,0.0,0.0,0.0,0.0
+39,top1,video9304,who is singing?,kid,who,13,woman on left,0.0,0.0,0.0,0.0
+39,top3,video9304,who is singing?,kid,who,13,woman,0.0,0.0,0.0,0.0
+40,videosuz,video9805,what are characters from video games dancing to old mc donald had?,farm,what,1,,0.0,0.0,0.0,0.0
+40,dogru_video,video9805,what are characters from video games dancing to old mc donald had?,farm,what,1,no,0.0,0.0,0.0,0.0
+40,top1,video9805,what are characters from video games dancing to old mc donald had?,farm,what,1,no,0.0,0.0,0.0,0.0
+40,top3,video9805,what are characters from video games dancing to old mc donald had?,farm,what,1,no,0.0,0.0,0.0,0.0
+41,videosuz,video9878,what is a man and woman doing?,look,what,128,hugging,0.0,0.0,0.0,0.0
+41,dogru_video,video9878,what is a man and woman doing?,look,what,128,looking out window,0.0,0.0,1.0,0.0
+41,top1,video9878,what is a man and woman doing?,look,what,128,sitting,0.0,0.0,0.0,0.0
+41,top3,video9878,what is a man and woman doing?,look,what,128,sitting,0.0,0.0,0.0,0.0
+42,videosuz,video7370,what is a man opening a box of?,sun,what,6,surprise,0.0,0.0,0.0,0.0
+42,dogru_video,video7370,what is a man opening a box of?,sun,what,6,popcorn,0.0,0.0,0.0,0.0
+42,top1,video7370,what is a man opening a box of?,sun,what,6,shoes,0.0,0.0,0.0,0.0
+42,top3,video7370,what is a man opening a box of?,sun,what,6,candy,0.0,0.0,0.0,0.0
+43,videosuz,video7688,who is walkilng on eggs?,man,who,1,The Walking Dead,0.0,0.0,0.0,0.0
+43,dogru_video,video7688,who is walkilng on eggs?,man,who,1,woman,0.0,0.0,0.0,0.0
+43,top1,video7688,who is walkilng on eggs?,man,who,1,woman,0.0,0.0,0.0,0.0
+43,top3,video7688,who is walkilng on eggs?,man,who,1,man,1.0,1.0,1.0,1.0
+44,videosuz,video8862,what is a group doing?,dance,what,4,Collaborating,0.0,0.0,0.0,0.0
+44,dogru_video,video8862,what is a group doing?,dance,what,4,no group,0.0,0.0,0.0,0.0
+44,top1,video8862,what is a group doing?,dance,what,4,no group,0.0,0.0,0.0,0.0
+44,top3,video8862,what is a group doing?,dance,what,4,playing video games,0.0,0.0,0.0,0.0
+45,videosuz,video9679,who talks about his computer parts?,man,who,1,Tech reviewer,0.0,0.0,0.0,0.0
+45,dogru_video,video9679,who talks about his computer parts?,man,who,1,no one,0.0,0.0,0.0,0.0
+45,top1,video9679,who talks about his computer parts?,man,who,1,no one,0.0,0.0,0.0,0.0
+45,top3,video9679,who talks about his computer parts?,man,who,1,man in blue shirt,0.0,1.0,1.0,1.0
+46,videosuz,video8811,what does a young boy watch with a film projector?,movie,what,75,movies,0.0,0.0,1.0,1.0
+46,dogru_video,video8811,what does a young boy watch with a film projector?,movie,what,75,movie,1.0,1.0,1.0,1.0
+46,top1,video8811,what does a young boy watch with a film projector?,movie,what,75,film,0.0,0.0,0.0,1.0
+46,top3,video8811,what does a young boy watch with a film projector?,movie,what,75,movie,1.0,1.0,1.0,1.0
+47,videosuz,video9695,what talks about an infamous pokemon episode?,video,what,1,Mewtwo Strikes Back,0.0,0.0,0.0,0.0
+47,dogru_video,video9695,what talks about an infamous pokemon episode?,video,what,1,denno senshi porygon,0.0,0.0,0.0,0.0
+47,top1,video9695,what talks about an infamous pokemon episode?,video,what,1,denno senshi porygon,0.0,0.0,0.0,0.0
+47,top3,video9695,what talks about an infamous pokemon episode?,video,what,1,Video 1,0.0,1.0,1.0,1.0
+48,videosuz,video8789,who interviews a man about islam and the christian religions?,woman,who,4,Noah Feldman,0.0,0.0,0.0,0.0
+48,dogru_video,video8789,who interviews a man about islam and the christian religions?,woman,who,4,fox news,0.0,0.0,0.0,0.0
+48,top1,video8789,who interviews a man about islam and the christian religions?,woman,who,4,sandra smith,0.0,0.0,0.0,0.0
+48,top3,video8789,who interviews a man about islam and the christian religions?,woman,who,4,sandra smith,0.0,0.0,0.0,0.0
+49,videosuz,video9693,what is a woman adding fish sauce and fish paste to?,pot,what,8,rice,0.0,0.0,0.0,0.0
+49,dogru_video,video9693,what is a woman adding fish sauce and fish paste to?,pot,what,8,pot,1.0,1.0,1.0,1.0
+49,top1,video9693,what is a woman adding fish sauce and fish paste to?,pot,what,8,pot,1.0,1.0,1.0,1.0
+49,top3,video9693,what is a woman adding fish sauce and fish paste to?,pot,what,8,a bowl,0.0,0.0,0.0,0.0
+50,videosuz,video9833,what does the bald man with the suit tell to translate to the other man that the medicine has to stay in united states?,hank,what,2,It must remain in the U.S.,0.0,0.0,0.0,0.0
+50,dogru_video,video9833,what does the bald man with the suit tell to translate to the other man that the medicine has to stay in united states?,hank,what,2,the medicine has to stay in united states,0.0,0.0,0.0,0.0
+50,top1,video9833,what does the bald man with the suit tell to translate to the other man that the medicine has to stay in united states?,hank,what,2,nothing,0.0,0.0,0.0,0.0
+50,top3,video9833,what does the bald man with the suit tell to translate to the other man that the medicine has to stay in united states?,hank,what,2,no,0.0,0.0,0.0,0.0
+51,videosuz,video9308,what were the women doing?,model,what,3,working,0.0,0.0,0.0,0.0
+51,dogru_video,video9308,what were the women doing?,model,what,3,walking,0.0,0.0,0.0,0.0
+51,top1,video9308,what were the women doing?,model,what,3,walking,0.0,0.0,0.0,0.0
+51,top3,video9308,what were the women doing?,model,what,3,walking,0.0,0.0,0.0,0.0
+52,videosuz,video7786,what is nice doing?,look,what,1,nothing,0.0,0.0,0.0,0.0
+52,dogru_video,video7786,what is nice doing?,look,what,1,dancing,0.0,0.0,0.0,0.0
+52,top1,video7786,what is nice doing?,look,what,1,dancing,0.0,0.0,0.0,0.0
+52,top3,video7786,what is nice doing?,look,what,1,playing guitar,0.0,0.0,0.0,0.0
+53,videosuz,video8479,who is preparing food?,person,who,4,chef,0.0,0.0,0.0,0.0
+53,dogru_video,video8479,who is preparing food?,person,who,4,person,1.0,1.0,1.0,1.0
+53,top1,video8479,who is preparing food?,person,who,4,woman,0.0,0.0,0.0,1.0
+53,top3,video8479,who is preparing food?,person,who,4,woman,0.0,0.0,0.0,1.0
+54,videosuz,video8662,what does a chef stir?,pot,what,18,ingredients,0.0,0.0,0.0,0.0
+54,dogru_video,video8662,what does a chef stir?,pot,what,18,mixture,0.0,0.0,0.0,0.0
+54,top1,video8662,what does a chef stir?,pot,what,18,soup,0.0,0.0,0.0,0.0
+54,top3,video8662,what does a chef stir?,pot,what,18,pot,1.0,1.0,1.0,1.0
+55,videosuz,video8499,what is a military engineer discusses doing?,scout,what,3,Build and maintain infrastructure for military operations.,0.0,0.0,0.0,0.0
+55,dogru_video,video8499,what is a military engineer discusses doing?,scout,what,3,building a bridge,0.0,0.0,0.0,0.0
+55,top1,video8499,what is a military engineer discusses doing?,scout,what,3,nothing,0.0,0.0,0.0,0.0
+55,top3,video8499,what is a military engineer discusses doing?,scout,what,3,nothing,0.0,0.0,0.0,0.0
+56,videosuz,video8089,what is a pretending to be a cop doing?,drive,what,1,Deception,0.0,0.0,0.0,0.0
+56,dogru_video,video8089,what is a pretending to be a cop doing?,drive,what,1,chase,0.0,0.0,0.0,0.0
+56,top1,video8089,what is a pretending to be a cop doing?,drive,what,1,chase,0.0,0.0,0.0,0.0
+56,top3,video8089,what is a pretending to be a cop doing?,drive,what,1,driving toy car,0.0,0.0,1.0,0.0
+57,videosuz,video7175,what does the band member take?,seat,what,22,a bag,0.0,0.0,0.0,0.0
+57,dogru_video,video7175,what does the band member take?,seat,what,22,a drink,0.0,0.0,0.0,0.0
+57,top1,video7175,what does the band member take?,seat,what,22,guitar,0.0,0.0,0.0,0.0
+57,top3,video7175,what does the band member take?,seat,what,22,guitar,0.0,0.0,0.0,0.0
+58,videosuz,video7462,who is sketching a woman?,individual,who,9,artist,0.0,0.0,0.0,1.0
+58,dogru_video,video7462,who is sketching a woman?,individual,who,9,artist,0.0,0.0,0.0,1.0
+58,top1,video7462,who is sketching a woman?,individual,who,9,artist,0.0,0.0,0.0,1.0
+58,top3,video7462,who is sketching a woman?,individual,who,9,man,0.0,0.0,0.0,0.0
+59,videosuz,video9201,what is teens are show doing?,interact,what,7,teens are show is a TV show.,0.0,0.0,0.0,0.0
+59,dogru_video,video9201,what is teens are show doing?,interact,what,7,running,0.0,0.0,0.0,0.0
+59,top1,video9201,what is teens are show doing?,interact,what,7,dancing,0.0,0.0,0.0,0.0
+59,top3,video9201,what is teens are show doing?,interact,what,7,dancing,0.0,0.0,0.0,0.0
+60,videosuz,video9306,what is lightning in?,sky,what,134,sky,1.0,1.0,1.0,1.0
+60,dogru_video,video9306,what is lightning in?,sky,what,134,sky,1.0,1.0,1.0,1.0
+60,top1,video9306,what is lightning in?,sky,what,134,not a question,0.0,0.0,0.0,0.0
+60,top3,video9306,what is lightning in?,sky,what,134,none,0.0,0.0,0.0,0.0
+61,videosuz,video8784,what is a person using on a different piece afterwards?,cookie,what,36,different piece,0.0,0.0,0.0,0.0
+61,dogru_video,video8784,what is a person using on a different piece afterwards?,cookie,what,36,pencil,0.0,0.0,0.0,0.0
+61,top1,video8784,what is a person using on a different piece afterwards?,cookie,what,36,glue gun,0.0,0.0,0.0,0.0
+61,top3,video8784,what is a person using on a different piece afterwards?,cookie,what,36,tape,0.0,0.0,0.0,0.0
+62,videosuz,video8416,what is man doing?,use,what,1,standing,0.0,0.0,0.0,0.0
+62,dogru_video,video8416,what is man doing?,use,what,1,speaking,0.0,0.0,0.0,0.0
+62,top1,video8416,what is man doing?,use,what,1,speaking,0.0,0.0,0.0,0.0
+62,top3,video8416,what is man doing?,use,what,1,singing,0.0,0.0,0.0,0.0
+63,videosuz,video8319,what do super hero captain america wearing?,mask,what,19,"Red, white, and blue uniform",0.0,0.0,0.0,0.0
+63,dogru_video,video8319,what do super hero captain america wearing?,mask,what,19,uniform,0.0,0.0,0.0,0.0
+63,top1,video8319,what do super hero captain america wearing?,mask,what,19,no super hero captain america,0.0,0.0,0.0,0.0
+63,top3,video8319,what do super hero captain america wearing?,mask,what,19,uniform,0.0,0.0,0.0,0.0
+64,videosuz,video7436,who is shooting a gun at another man?,man,who,49,The man in the image.,0.0,1.0,1.0,1.0
+64,dogru_video,video7436,who is shooting a gun at another man?,man,who,49,man,1.0,1.0,1.0,1.0
+64,top1,video7436,who is shooting a gun at another man?,man,who,49,man in white shirt,0.0,1.0,1.0,0.0
+64,top3,video7436,who is shooting a gun at another man?,man,who,49,man in striped shirt,0.0,1.0,1.0,0.0
+65,videosuz,video7619,who obama giving an address?,president,who,66,Barack Obama,0.0,0.0,0.0,0.0
+65,dogru_video,video7619,who obama giving an address?,president,who,66,kenya american,0.0,0.0,0.0,0.0
+65,top1,video7619,who obama giving an address?,president,who,66,no one,0.0,0.0,0.0,0.0
+65,top3,video7619,who obama giving an address?,president,who,66,no one,0.0,0.0,0.0,0.0
+66,videosuz,video8671,who gestures while talking on a mobile phone in a bathroom?,man,who,255,person,0.0,0.0,0.0,0.0
+66,dogru_video,video8671,who gestures while talking on a mobile phone in a bathroom?,man,who,255,woman,0.0,0.0,0.0,0.0
+66,top1,video8671,who gestures while talking on a mobile phone in a bathroom?,man,who,255,man,1.0,1.0,1.0,1.0
+66,top3,video8671,who gestures while talking on a mobile phone in a bathroom?,man,who,255,woman,0.0,0.0,0.0,0.0
+67,videosuz,video9202,what is a group of people doing?,perform,what,33,collaborating,0.0,0.0,0.0,0.0
+67,dogru_video,video9202,what is a group of people doing?,perform,what,33,singing,0.0,0.0,0.0,0.0
+67,top1,video9202,what is a group of people doing?,perform,what,33,singing,0.0,0.0,0.0,0.0
+67,top3,video9202,what is a group of people doing?,perform,what,33,singing,0.0,0.0,0.0,0.0
+68,videosuz,video7768,what shows a drawer opening?,animation,what,1,Drawer open indicator,0.0,0.0,0.0,0.0
+68,dogru_video,video7768,what shows a drawer opening?,animation,what,1,green cabinet,0.0,0.0,0.0,0.0
+68,top1,video7768,what shows a drawer opening?,animation,what,1,green cabinet,0.0,0.0,0.0,0.0
+68,top3,video7768,what shows a drawer opening?,animation,what,1,video 1,0.0,0.0,0.0,0.0
+69,videosuz,video9514,what does toyota s with lot of back seat space?,car,what,1,Toyota Sienna,0.0,0.0,0.0,1.0
+69,dogru_video,video9514,what does toyota s with lot of back seat space?,car,what,1,FJ Cruiser,0.0,0.0,0.0,0.0
+69,top1,video9514,what does toyota s with lot of back seat space?,car,what,1,FJ Cruiser,0.0,0.0,0.0,0.0
+69,top3,video9514,what does toyota s with lot of back seat space?,car,what,1,video 1,0.0,0.0,0.0,0.0
+70,videosuz,video7704,what is a man is filmed 2 different times one with a normal doing?,look,what,1,normal,0.0,0.0,0.0,0.0
+70,dogru_video,video7704,what is a man is filmed 2 different times one with a normal doing?,look,what,1,controllo a 2 mesi dall'interv,0.0,0.0,0.0,0.0
+70,top1,video7704,what is a man is filmed 2 different times one with a normal doing?,look,what,1,controllo a 2 mesi dall'interv,0.0,0.0,0.0,0.0
+70,top3,video7704,what is a man is filmed 2 different times one with a normal doing?,look,what,1,no,0.0,0.0,0.0,0.0
+71,videosuz,video7160,what is an animated man doing?,sit,what,1,dancing,0.0,0.0,0.0,0.0
+71,dogru_video,video7160,what is an animated man doing?,sit,what,1,sleeping,0.0,0.0,0.0,0.0
+71,top1,video7160,what is an animated man doing?,sit,what,1,sleeping,0.0,0.0,0.0,0.0
+71,top3,video7160,what is an animated man doing?,sit,what,1,sleeping,0.0,0.0,0.0,0.0
+72,videosuz,video9416,what is person doing?,record,what,1,standing,0.0,0.0,0.0,0.0
+72,dogru_video,video9416,what is person doing?,record,what,1,running,0.0,0.0,0.0,0.0
+72,top1,video9416,what is person doing?,record,what,1,running,0.0,0.0,0.0,0.0
+72,top3,video9416,what is person doing?,record,what,1,petting horse,0.0,0.0,0.0,0.0
+73,videosuz,video9020,who is talking?,man,who,1,Speaker,0.0,0.0,0.0,0.0
+73,dogru_video,video9020,who is talking?,man,who,1,man,1.0,1.0,1.0,1.0
+73,top1,video9020,who is talking?,man,who,1,man,1.0,1.0,1.0,1.0
+73,top3,video9020,who is talking?,man,who,1,coach,0.0,0.0,0.0,0.0
+74,videosuz,video7333,who is telling about of two men?,woman,who,1,The narrator,0.0,0.0,0.0,0.0
+74,dogru_video,video7333,who is telling about of two men?,woman,who,1,george bernard shaw and vincent van,0.0,0.0,0.0,0.0
+74,top1,video7333,who is telling about of two men?,woman,who,1,george bernard shaw and vincent van,0.0,0.0,0.0,0.0
+74,top3,video7333,who is telling about of two men?,woman,who,1,george bernard shaw,0.0,0.0,0.0,0.0
+75,videosuz,video7789,what are playing football and hockey?,oeioke,what,9,Sports,0.0,0.0,0.0,0.0
+75,dogru_video,video7789,what are playing football and hockey?,oeioke,what,9,football and hockey,0.0,0.0,0.0,0.0
+75,top1,video7789,what are playing football and hockey?,oeioke,what,9,hockey,0.0,0.0,0.0,0.0
+75,top3,video7789,what are playing football and hockey?,oeioke,what,9,hockey,0.0,0.0,0.0,0.0
+76,videosuz,video8483,what is a woman making?,dough,what,4,unknown,0.0,0.0,0.0,0.0
+76,dogru_video,video8483,what is a woman making?,dough,what,4,dough,1.0,1.0,1.0,1.0
+76,top1,video8483,what is a woman making?,dough,what,4,salsa,0.0,0.0,0.0,0.0
+76,top3,video8483,what is a woman making?,dough,what,4,sauce,0.0,0.0,0.0,0.0
+77,videosuz,video8441,what is outside?,crowd,what,117,outside,0.0,0.0,0.0,0.0
+77,dogru_video,video8441,what is outside?,crowd,what,117,no outside,0.0,0.0,0.0,0.0
+77,top1,video8441,what is outside?,crowd,what,117,no outside,0.0,0.0,0.0,0.0
+77,top3,video8441,what is outside?,crowd,what,117,cars,0.0,0.0,0.0,0.0
+78,videosuz,video9026,what does a man sit in at a piano while a nazi soldier stands by?,chair,what,1,bench,0.0,0.0,0.0,1.0
+78,dogru_video,video9026,what does a man sit in at a piano while a nazi soldier stands by?,chair,what,1,chair,1.0,1.0,1.0,1.0
+78,top1,video9026,what does a man sit in at a piano while a nazi soldier stands by?,chair,what,1,chair,1.0,1.0,1.0,1.0
+78,top3,video9026,what does a man sit in at a piano while a nazi soldier stands by?,chair,what,1,piano,0.0,0.0,0.0,0.0
+79,videosuz,video7767,what does a man sing with?,mike,what,146,voice,0.0,0.0,0.0,0.0
+79,dogru_video,video7767,what does a man sing with?,mike,what,146,monster energy drink,0.0,0.0,0.0,0.0
+79,top1,video7767,what does a man sing with?,mike,what,146,no one,0.0,0.0,0.0,0.0
+79,top3,video7767,what does a man sing with?,mike,what,146,basketball,0.0,0.0,0.0,0.0
+80,videosuz,video7147,who adds bacon to burgers he s grilling?,guy,who,1,me,0.0,0.0,0.0,0.0
+80,dogru_video,video7147,who adds bacon to burgers he s grilling?,guy,who,1,man,0.0,0.0,0.0,1.0
+80,top1,video7147,who adds bacon to burgers he s grilling?,guy,who,1,man,0.0,0.0,0.0,1.0
+80,top3,video7147,who adds bacon to burgers he s grilling?,guy,who,1,man,0.0,0.0,0.0,1.0
+81,videosuz,video9247,what are characters doing?,talk,what,24,acting,0.0,0.0,0.0,0.0
+81,dogru_video,video9247,what are characters doing?,talk,what,24,standing,0.0,0.0,0.0,0.0
+81,top1,video9247,what are characters doing?,talk,what,24,dancing,0.0,0.0,0.0,0.0
+81,top3,video9247,what are characters doing?,talk,what,24,dancing,0.0,0.0,0.0,0.0
+82,videosuz,video8496,what is young ethnic female in her bedroom doing?,talk,what,1,studying,0.0,0.0,0.0,0.0
+82,dogru_video,video8496,what is young ethnic female in her bedroom doing?,talk,what,1,singing,0.0,0.0,0.0,0.0
+82,top1,video8496,what is young ethnic female in her bedroom doing?,talk,what,1,singing,0.0,0.0,0.0,0.0
+82,top3,video8496,what is young ethnic female in her bedroom doing?,talk,what,1,singing,0.0,0.0,0.0,0.0
+83,videosuz,video7217,who is adjusting the stroller?,woman,who,4,mother,0.0,0.0,0.0,1.0
+83,dogru_video,video7217,who is adjusting the stroller?,woman,who,4,woman,1.0,1.0,1.0,1.0
+83,top1,video7217,who is adjusting the stroller?,woman,who,4,woman,1.0,1.0,1.0,1.0
+83,top3,video7217,who is adjusting the stroller?,woman,who,4,woman,1.0,1.0,1.0,1.0
+84,videosuz,video8927,who is talking about politicians?,person,who,1,The text does not specify who is talking about politicians,0.0,0.0,0.0,0.0
+84,dogru_video,video8927,who is talking about politicians?,person,who,1,hillary clinton,0.0,0.0,0.0,0.0
+84,top1,video8927,who is talking about politicians?,person,who,1,hillary clinton,0.0,0.0,0.0,0.0
+84,top3,video8927,who is talking about politicians?,person,who,1,sandra smith,0.0,0.0,0.0,0.0
+85,videosuz,video9450,who talks to some soldiers?,commander,who,1,General,0.0,0.0,0.0,1.0
+85,dogru_video,video9450,who talks to some soldiers?,commander,who,1,man in uniform,0.0,0.0,0.0,0.0
+85,top1,video9450,who talks to some soldiers?,commander,who,1,man in uniform,0.0,0.0,0.0,0.0
+85,top3,video9450,who talks to some soldiers?,commander,who,1,man in uniform,0.0,0.0,0.0,0.0
+86,videosuz,video8246,who is giving instructions on how to fix a car?,man,who,10,Mechanic,0.0,0.0,0.0,0.0
+86,dogru_video,video8246,who is giving instructions on how to fix a car?,man,who,10,no one,0.0,0.0,0.0,0.0
+86,top1,video8246,who is giving instructions on how to fix a car?,man,who,10,man,1.0,1.0,1.0,1.0
+86,top3,video8246,who is giving instructions on how to fix a car?,man,who,10,man,1.0,1.0,1.0,1.0
+87,videosuz,video8464,what are a man is explain some thing in the stage and people doing?,watch,what,1,listening,0.0,0.0,0.0,0.0
+87,dogru_video,video8464,what are a man is explain some thing in the stage and people doing?,watch,what,1,watching,0.0,0.0,1.0,1.0
+87,top1,video8464,what are a man is explain some thing in the stage and people doing?,watch,what,1,watching,0.0,0.0,1.0,1.0
+87,top3,video8464,what are a man is explain some thing in the stage and people doing?,watch,what,1,debate,0.0,0.0,0.0,0.0
+88,videosuz,video9807,what is a planet being filmed from?,space,what,4,space,1.0,1.0,1.0,1.0
+88,dogru_video,video9807,what is a planet being filmed from?,space,what,4,space,1.0,1.0,1.0,1.0
+88,top1,video9807,what is a planet being filmed from?,space,what,4,space,1.0,1.0,1.0,1.0
+88,top3,video9807,what is a planet being filmed from?,space,what,4,space,1.0,1.0,1.0,1.0
+89,videosuz,video7751,how many women talk about where to stay?,two,how,4,1000000000,0.0,0.0,0.0,0.0
+89,dogru_video,video7751,how many women talk about where to stay?,two,how,4,2,0.0,0.0,0.0,1.0
+89,top1,video7751,how many women talk about where to stay?,two,how,4,0,0.0,0.0,0.0,0.0
+89,top3,video7751,how many women talk about where to stay?,two,how,4,0,0.0,0.0,0.0,0.0
+90,videosuz,video8622,what are some guys doing?,look,what,2,various activities,0.0,0.0,0.0,0.0
+90,dogru_video,video8622,what are some guys doing?,look,what,2,solving rubik's cube,0.0,0.0,0.0,0.0
+90,top1,video8622,what are some guys doing?,look,what,2,solving rubik's cube,0.0,0.0,0.0,0.0
+90,top3,video8622,what are some guys doing?,look,what,2,solving rubik's cube,0.0,0.0,0.0,0.0
+91,videosuz,video9328,what is going very fast?,car,what,1,time,0.0,0.0,0.0,0.0
+91,dogru_video,video9328,what is going very fast?,car,what,1,car,1.0,1.0,1.0,1.0
+91,top1,video9328,what is going very fast?,car,what,1,car,1.0,1.0,1.0,1.0
+91,top3,video9328,what is going very fast?,car,what,1,cars,0.0,0.0,1.0,1.0
+92,videosuz,video8482,what is the late show comes to a close by doing?,pan,what,2,A musical number,0.0,0.0,0.0,0.0
+92,dogru_video,video8482,what is the late show comes to a close by doing?,pan,what,2,will be back,0.0,0.0,0.0,0.0
+92,top1,video8482,what is the late show comes to a close by doing?,pan,what,2,too much time on your hands?,0.0,0.0,0.0,0.0
+92,top3,video8482,what is the late show comes to a close by doing?,pan,what,2,closing credits,0.0,0.0,0.0,0.0
+93,videosuz,video9246,who is shown?,sceneary,who,1,The person shown is not specified in the given text,0.0,0.0,0.0,0.0
+93,dogru_video,video9246,who is shown?,sceneary,who,1,no one,0.0,0.0,0.0,0.0
+93,top1,video9246,who is shown?,sceneary,who,1,no one,0.0,0.0,0.0,0.0
+93,top3,video9246,who is shown?,sceneary,who,1,woman,0.0,0.0,0.0,0.0
+94,videosuz,video9822,who is applying lip gloss?,woman,who,63,lips,0.0,0.0,0.0,0.0
+94,dogru_video,video9822,who is applying lip gloss?,woman,who,63,woman,1.0,1.0,1.0,1.0
+94,top1,video9822,who is applying lip gloss?,woman,who,63,woman,1.0,1.0,1.0,1.0
+94,top3,video9822,who is applying lip gloss?,woman,who,63,woman in red shirt,0.0,1.0,1.0,1.0
+95,videosuz,video9549,what points at different areas on a screen then goes to it?,cursor,what,5,Pointer,0.0,0.0,0.0,1.0
+95,dogru_video,video9549,what points at different areas on a screen then goes to it?,cursor,what,5,cursor,1.0,1.0,1.0,1.0
+95,top1,video9549,what points at different areas on a screen then goes to it?,cursor,what,5,cursor,1.0,1.0,1.0,1.0
+95,top3,video9549,what points at different areas on a screen then goes to it?,cursor,what,5,cursor,1.0,1.0,1.0,1.0
+96,videosuz,video9221,who lifted by robot hands?,minecraft,who,15,A man,0.0,0.0,0.0,0.0
+96,dogru_video,video9221,who lifted by robot hands?,minecraft,who,15,man,0.0,0.0,0.0,0.0
+96,top1,video9221,who lifted by robot hands?,minecraft,who,15,G,0.0,0.0,0.0,0.0
+96,top3,video9221,who lifted by robot hands?,minecraft,who,15,G,0.0,0.0,0.0,0.0
+97,videosuz,video8914,when are a group of models?,stage,when,7,"A group of models is called a ""model group",0.0,0.0,0.0,0.0
+97,dogru_video,video8914,when are a group of models?,stage,when,7,on stage,0.0,1.0,1.0,1.0
+97,top1,video8914,when are a group of models?,stage,when,7,0.0 seconds,0.0,0.0,0.0,0.0
+97,top3,video8914,when are a group of models?,stage,when,7,0.0 seconds,0.0,0.0,0.0,0.0
+98,videosuz,video7939,who is the woman assisting?,man,who,1,assistant,0.0,0.0,0.0,0.0
+98,dogru_video,video7939,who is the woman assisting?,man,who,1,man,1.0,1.0,1.0,1.0
+98,top1,video7939,who is the woman assisting?,man,who,1,man,1.0,1.0,1.0,1.0
+98,top3,video7939,who is the woman assisting?,man,who,1,man,1.0,1.0,1.0,1.0
+99,videosuz,video8300,what is a woman explaining by step?,step,what,1,Step-by-step explanation,0.0,0.0,0.0,0.0
+99,dogru_video,video8300,what is a woman explaining by step?,step,what,1,adding ketchup to the pot,0.0,0.0,0.0,0.0
+99,top1,video8300,what is a woman explaining by step?,step,what,1,adding ketchup to the pot,0.0,0.0,0.0,0.0
+99,top3,video8300,what is a woman explaining by step?,step,what,1,adding ketchup to the pot,0.0,0.0,0.0,0.0
+100,videosuz,video7367,who is singing?,man,who,9,Singer,0.0,0.0,0.0,0.0
+100,dogru_video,video7367,who is singing?,man,who,9,eminem,0.0,0.0,0.0,0.0
+100,top1,video7367,who is singing?,man,who,9,the lead singer,0.0,0.0,0.0,0.0
+100,top3,video7367,who is singing?,man,who,9,girl,0.0,0.0,0.0,0.0
+101,videosuz,video7792,what is someone walks through minecraft doing?,cut,what,5,walking,0.0,0.0,0.0,0.0
+101,dogru_video,video7792,what is someone walks through minecraft doing?,cut,what,5,exploring,0.0,0.0,0.0,0.0
+101,top1,video7792,what is someone walks through minecraft doing?,cut,what,5,crafting,0.0,0.0,0.0,0.0
+101,top3,video7792,what is someone walks through minecraft doing?,cut,what,5,crafting,0.0,0.0,0.0,0.0
+102,videosuz,video7834,what is guy in blue shirt and tie doing?,talk,what,1,standing,0.0,0.0,0.0,0.0
+102,dogru_video,video7834,what is guy in blue shirt and tie doing?,talk,what,1,talking,0.0,0.0,1.0,1.0
+102,top1,video7834,what is guy in blue shirt and tie doing?,talk,what,1,talking,0.0,0.0,1.0,1.0
+102,top3,video7834,what is guy in blue shirt and tie doing?,talk,what,1,talking,0.0,0.0,1.0,1.0
+103,videosuz,video7202,what are a group of people doing?,dance,what,2,working,0.0,0.0,0.0,0.0
+103,dogru_video,video7202,what are a group of people doing?,dance,what,2,dancing,0.0,0.0,1.0,1.0
+103,top1,video7202,what are a group of people doing?,dance,what,2,dancing,0.0,0.0,1.0,1.0
+103,top3,video7202,what are a group of people doing?,dance,what,2,dancing,0.0,0.0,1.0,1.0
+104,videosuz,video7586,what is a lady in the car doing?,talk,what,16,driving,0.0,0.0,0.0,0.0
+104,dogru_video,video7586,what is a lady in the car doing?,talk,what,16,waving,0.0,0.0,0.0,0.0
+104,top1,video7586,what is a lady in the car doing?,talk,what,16,no lady in car,0.0,0.0,0.0,0.0
+104,top3,video7586,what is a lady in the car doing?,talk,what,16,singing,0.0,0.0,0.0,0.0
+105,videosuz,video9236,what does a man in collared shirt walk down into room?,hall,what,15,into room,0.0,0.0,0.0,0.0
+105,dogru_video,video9236,what does a man in collared shirt walk down into room?,hall,what,15,hallway,0.0,0.0,0.0,1.0
+105,top1,video9236,what does a man in collared shirt walk down into room?,hall,what,15,stairs,0.0,0.0,0.0,0.0
+105,top3,video9236,what does a man in collared shirt walk down into room?,hall,what,15,car,0.0,0.0,0.0,0.0
+106,videosuz,video9797,what are people playing?,football,what,1,Games,0.0,0.0,0.0,0.0
+106,dogru_video,video9797,what are people playing?,football,what,1,football,1.0,1.0,1.0,1.0
+106,top1,video9797,what are people playing?,football,what,1,football,1.0,1.0,1.0,1.0
+106,top3,video9797,what are people playing?,football,what,1,football,1.0,1.0,1.0,1.0
+107,videosuz,video8803,what is a man brushing?,sand,what,4,teeth,0.0,0.0,0.0,0.0
+107,dogru_video,video8803,what is a man brushing?,sand,what,4,sand,1.0,1.0,1.0,1.0
+107,top1,video8803,what is a man brushing?,sand,what,4,no brush,0.0,0.0,0.0,0.0
+107,top3,video8803,what is a man brushing?,sand,what,4,no man brushing,0.0,0.0,0.0,0.0
+108,videosuz,video8450,who has left two skiers one in yellow and one in red on a mountain?,helicoptor,who,1,no one,0.0,0.0,0.0,0.0
+108,dogru_video,video8450,who has left two skiers one in yellow and one in red on a mountain?,helicoptor,who,1,helicopter,0.0,0.0,0.0,1.0
+108,top1,video8450,who has left two skiers one in yellow and one in red on a mountain?,helicoptor,who,1,helicopter,0.0,0.0,0.0,1.0
+108,top3,video8450,who has left two skiers one in yellow and one in red on a mountain?,helicoptor,who,1,helicopter,0.0,0.0,0.0,1.0
+109,videosuz,video8686,who is giving a tutorial?,woman,who,4,The user,0.0,0.0,0.0,0.0
+109,dogru_video,video8686,who is giving a tutorial?,woman,who,4,woman,1.0,1.0,1.0,1.0
+109,top1,video8686,who is giving a tutorial?,woman,who,4,woman,1.0,1.0,1.0,1.0
+109,top3,video8686,who is giving a tutorial?,woman,who,4,woman in blue shirt,0.0,1.0,1.0,1.0
+110,videosuz,video7419,when is a person singing?,stage,when,2,when they produce sound with their voice to sing,0.0,0.0,0.0,0.0
+110,dogru_video,video7419,when is a person singing?,stage,when,2,0.1 seconds,0.0,0.0,0.0,0.0
+110,top1,video7419,when is a person singing?,stage,when,2,0.2 seconds,0.0,0.0,0.0,0.0
+110,top3,video7419,when is a person singing?,stage,when,2,video 1,0.0,0.0,0.0,0.0
+111,videosuz,video7135,what is a person on a stage talking to?,someone,what,10,audience,0.0,0.0,0.0,1.0
+111,dogru_video,video7135,what is a person on a stage talking to?,someone,what,10,audience,0.0,0.0,0.0,1.0
+111,top1,video7135,what is a person on a stage talking to?,someone,what,10,no one,0.0,0.0,0.0,0.0
+111,top3,video7135,what is a person on a stage talking to?,someone,what,10,audience,0.0,0.0,0.0,1.0
+112,videosuz,video9872,what do a person playing gee?,tar,what,582,game,0.0,0.0,0.0,0.0
+112,dogru_video,video9872,what do a person playing gee?,tar,what,582,guitar,0.0,0.0,0.0,0.0
+112,top1,video9872,what do a person playing gee?,tar,what,582,game,0.0,0.0,0.0,0.0
+112,top3,video9872,what do a person playing gee?,tar,what,582,garry's mod,0.0,0.0,0.0,0.0
+113,videosuz,video9245,who is giving interview to a man?,person,who,19,Interviewer,0.0,0.0,0.0,1.0
+113,dogru_video,video9245,who is giving interview to a man?,person,who,19,man,0.0,0.0,0.0,0.0
+113,top1,video9245,who is giving interview to a man?,person,who,19,man,0.0,0.0,0.0,0.0
+113,top3,video9245,who is giving interview to a man?,person,who,19,man,0.0,0.0,0.0,0.0
+114,videosuz,video8685,who is drinking a liquid?,man,who,29,person,0.0,0.0,0.0,1.0
+114,dogru_video,video8685,who is drinking a liquid?,man,who,29,man in black shirt,0.0,1.0,1.0,1.0
+114,top1,video8685,who is drinking a liquid?,man,who,29,man,1.0,1.0,1.0,1.0
+114,top3,video8685,who is drinking a liquid?,man,who,29,man in red apron,0.0,1.0,1.0,1.0
+115,videosuz,video7843,what are a group of people gathered in?,classroom,what,3,crowd,0.0,0.0,0.0,0.0
+115,dogru_video,video7843,what are a group of people gathered in?,classroom,what,3,classroom,1.0,1.0,1.0,1.0
+115,top1,video7843,what are a group of people gathered in?,classroom,what,3,classroom,1.0,1.0,1.0,1.0
+115,top3,video7843,what are a group of people gathered in?,classroom,what,3,classroom,1.0,1.0,1.0,1.0
+116,videosuz,video7157,who is talking to pokemon?,girl,who,2,Trainer,0.0,0.0,0.0,0.0
+116,dogru_video,video7157,who is talking to pokemon?,girl,who,2,ash ketchum,0.0,0.0,0.0,0.0
+116,top1,video7157,who is talking to pokemon?,girl,who,2,no one,0.0,0.0,0.0,0.0
+116,top3,video7157,who is talking to pokemon?,girl,who,2,ash ketchum,0.0,0.0,0.0,0.0
+117,videosuz,video8656,who is preparing some food?,person,who,3,Someone,0.0,0.0,0.0,1.0
+117,dogru_video,video8656,who is preparing some food?,person,who,3,no one,0.0,0.0,0.0,0.0
+117,top1,video8656,who is preparing some food?,person,who,3,woman,0.0,0.0,0.0,1.0
+117,top3,video8656,who is preparing some food?,person,who,3,woman,0.0,0.0,0.0,1.0
+118,videosuz,video8681,what is shown?,advertisement,what,1,A person holding a phone.,0.0,0.0,0.0,0.0
+118,dogru_video,video8681,what is shown?,advertisement,what,1,vodafone the fastest 3g network,0.0,0.0,0.0,0.0
+118,top1,video8681,what is shown?,advertisement,what,1,vodafone the fastest 3g network,0.0,0.0,0.0,0.0
+118,top3,video8681,what is shown?,advertisement,what,1,video clips,0.0,0.0,0.0,0.0
+119,videosuz,video7978,what does men s tournament is exciting for the audience?,badminton,what,1,"High stakes, drama, star power",0.0,0.0,0.0,0.0
+119,dogru_video,video7978,what does men s tournament is exciting for the audience?,badminton,what,1,fast-paced action,0.0,0.0,0.0,0.0
+119,top1,video7978,what does men s tournament is exciting for the audience?,badminton,what,1,fast-paced action,0.0,0.0,0.0,0.0
+119,top3,video7978,what does men s tournament is exciting for the audience?,badminton,what,1,fast-paced action,0.0,0.0,0.0,0.0
+120,videosuz,video8798,when do a massive fireworks display?,night,when,3,4th of July,0.0,0.0,0.0,0.0
+120,dogru_video,video8798,when do a massive fireworks display?,night,when,3,night,1.0,1.0,1.0,1.0
+120,top1,video8798,when do a massive fireworks display?,night,when,3,new year's eve,0.0,0.0,0.0,0.0
+120,top3,video8798,when do a massive fireworks display?,night,when,3,night,1.0,1.0,1.0,1.0
+121,videosuz,video9303,what are children singing in?,competition,what,27,Songs,0.0,0.0,0.0,0.0
+121,dogru_video,video9303,what are children singing in?,competition,what,27,voice kids philippines,0.0,0.0,0.0,0.0
+121,top1,video9303,what are children singing in?,competition,what,27,no children singing,0.0,0.0,0.0,0.0
+121,top3,video9303,what are children singing in?,competition,what,27,school,0.0,0.0,0.0,0.0
+122,videosuz,video7545,what is a person doing?,play,what,9,standing,0.0,0.0,0.0,0.0
+122,dogru_video,video7545,what is a person doing?,play,what,9,playing guitar,0.0,0.0,1.0,0.0
+122,top1,video7545,what is a person doing?,play,what,9,playing guitar,0.0,0.0,1.0,0.0
+122,top3,video7545,what is a person doing?,play,what,9,playing guitar,0.0,0.0,1.0,0.0
+123,videosuz,video8655,what breaks some boards?,animal,what,3,water,0.0,0.0,0.0,0.0
+123,dogru_video,video8655,what breaks some boards?,animal,what,3,squirrel,0.0,0.0,0.0,1.0
+123,top1,video8655,what breaks some boards?,animal,what,3,monkey,0.0,0.0,0.0,1.0
+123,top3,video8655,what breaks some boards?,animal,what,3,squirrel,0.0,0.0,0.0,1.0
+124,videosuz,video7946,what is a man in a brown suit doing?,talk,what,1,walking,0.0,0.0,0.0,0.0
+124,dogru_video,video7946,what is a man in a brown suit doing?,talk,what,1,talking,0.0,0.0,1.0,1.0
+124,top1,video7946,what is a man in a brown suit doing?,talk,what,1,talking,0.0,0.0,1.0,1.0
+124,top3,video7946,what is a man in a brown suit doing?,talk,what,1,sitting,0.0,0.0,0.0,0.0
+125,videosuz,video9775,who is talking to jimmy kimmel?,boy,who,1,Jimmy Kimmel is talking to himself.,0.0,0.0,0.0,0.0
+125,dogru_video,video9775,who is talking to jimmy kimmel?,boy,who,1,no one,0.0,0.0,0.0,0.0
+125,top1,video9775,who is talking to jimmy kimmel?,boy,who,1,no one,0.0,0.0,0.0,0.0
+125,top3,video9775,who is talking to jimmy kimmel?,boy,who,1,jimmy kimmel live,0.0,0.0,0.0,0.0
+126,videosuz,video9839,what is shown at its childhood stage then at adulthood?,cartoon,what,1,Childhood: innocence; Adulthood: responsibility,0.0,0.0,0.0,0.0
+126,dogru_video,video9839,what is shown at its childhood stage then at adulthood?,cartoon,what,1,foal (f) adult,0.0,0.0,0.0,0.0
+126,top1,video9839,what is shown at its childhood stage then at adulthood?,cartoon,what,1,foal (f) adult,0.0,0.0,0.0,0.0
+126,top3,video9839,what is shown at its childhood stage then at adulthood?,cartoon,what,1,foal (f),0.0,0.0,0.0,0.0
+127,videosuz,video7967,what is a man with very long beard talking in?,news,what,88,beard,0.0,0.0,0.0,0.0
+127,dogru_video,video7967,what is a man with very long beard talking in?,news,what,88,microphone,0.0,0.0,0.0,0.0
+127,top1,video7967,what is a man with very long beard talking in?,news,what,88,no man with very long beard talking in,0.0,0.0,0.0,0.0
+127,top3,video7967,what is a man with very long beard talking in?,news,what,88,not a question,0.0,0.0,0.0,0.0
+128,videosuz,video8495,what are many plastic trays kept a hand is turning one tray which contain number bottles with some stuff filled and closed in?,cupboard,what,1,Bottle cap dispenser,0.0,0.0,0.0,0.0
+128,dogru_video,video8495,what are many plastic trays kept a hand is turning one tray which contain number bottles with some stuff filled and closed in?,cupboard,what,1,spices,0.0,0.0,0.0,0.0
+128,top1,video8495,what are many plastic trays kept a hand is turning one tray which contain number bottles with some stuff filled and closed in?,cupboard,what,1,spices,0.0,0.0,0.0,0.0
+128,top3,video8495,what are many plastic trays kept a hand is turning one tray which contain number bottles with some stuff filled and closed in?,cupboard,what,1,spices,0.0,0.0,0.0,0.0
+129,videosuz,video8828,what are two men doing?,host,what,112,standing,0.0,0.0,0.0,0.0
+129,dogru_video,video8828,what are two men doing?,host,what,112,talking,0.0,0.0,0.0,0.0
+129,top1,video8828,what are two men doing?,host,what,112,talking,0.0,0.0,0.0,0.0
+129,top3,video8828,what are two men doing?,host,what,112,sitting,0.0,0.0,0.0,0.0
+130,videosuz,video7203,what is someone doing?,start,what,32,working,0.0,0.0,0.0,0.0
+130,dogru_video,video7203,what is someone doing?,start,what,32,playing game,0.0,0.0,0.0,0.0
+130,top1,video7203,what is someone doing?,start,what,32,playing game,0.0,0.0,0.0,0.0
+130,top3,video7203,what is someone doing?,start,what,32,fixing computer,0.0,0.0,0.0,0.0
+131,videosuz,video9347,what is a woman with blonde hair talking to?,animal,what,3,a man,0.0,0.0,0.0,0.0
+131,dogru_video,video9347,what is a woman with blonde hair talking to?,animal,what,3,camera,0.0,0.0,0.0,0.0
+131,top1,video9347,what is a woman with blonde hair talking to?,animal,what,3,camera,0.0,0.0,0.0,0.0
+131,top3,video9347,what is a woman with blonde hair talking to?,animal,what,3,students,0.0,0.0,0.0,0.0
+132,videosuz,video9798,what is a man doing?,cook,what,3,standing,0.0,0.0,0.0,0.0
+132,dogru_video,video9798,what is a man doing?,cook,what,3,cutting onion,0.0,0.0,0.0,0.0
+132,top1,video9798,what is a man doing?,cook,what,3,cooking,0.0,0.0,1.0,1.0
+132,top3,video9798,what is a man doing?,cook,what,3,cooking,0.0,0.0,1.0,1.0
+133,videosuz,video9252,what does a garage door open for?,vehicle,what,2,Access,0.0,0.0,0.0,0.0
+133,dogru_video,video9252,what does a garage door open for?,vehicle,what,2,car,0.0,0.0,0.0,1.0
+133,top1,video9252,what does a garage door open for?,vehicle,what,2,exit,0.0,0.0,0.0,0.0
+133,top3,video9252,what does a garage door open for?,vehicle,what,2,entrance,0.0,0.0,0.0,0.0
+134,videosuz,video9203,who is a man speaking is gesturing with his hands?,man,who,1,man,1.0,1.0,1.0,1.0
+134,dogru_video,video9203,who is a man speaking is gesturing with his hands?,man,who,1,man,1.0,1.0,1.0,1.0
+134,top1,video9203,who is a man speaking is gesturing with his hands?,man,who,1,man,1.0,1.0,1.0,1.0
+134,top3,video9203,who is a man speaking is gesturing with his hands?,man,who,1,man in blue shirt,0.0,1.0,1.0,1.0
+135,videosuz,video9226,what is a girl doing?,talk,what,2,standing,0.0,0.0,0.0,0.0
+135,dogru_video,video9226,what is a girl doing?,talk,what,2,playing basketball,0.0,0.0,0.0,0.0
+135,top1,video9226,what is a girl doing?,talk,what,2,getting makeup on,0.0,0.0,0.0,0.0
+135,top3,video9226,what is a girl doing?,talk,what,2,painting her headband,0.0,0.0,0.0,0.0
+136,videosuz,video9609,what is person wearing in the airplane?,safety,what,1,jacket,0.0,0.0,0.0,0.0
+136,dogru_video,video9609,what is person wearing in the airplane?,safety,what,1,helmet,0.0,0.0,0.0,0.0
+136,top1,video9609,what is person wearing in the airplane?,safety,what,1,helmet,0.0,0.0,0.0,0.0
+136,top3,video9609,what is person wearing in the airplane?,safety,what,1,helmet,0.0,0.0,0.0,0.0
+137,videosuz,video8453,what does a man point at another man?,gun,what,344,finger,0.0,0.0,0.0,0.0
+137,dogru_video,video8453,what does a man point at another man?,gun,what,344,wine glass,0.0,0.0,0.0,0.0
+137,top1,video8453,what does a man point at another man?,gun,what,344,blue container,0.0,0.0,0.0,0.0
+137,top3,video8453,what does a man point at another man?,gun,what,344,gun,1.0,1.0,1.0,1.0
+138,videosuz,video7556,what do men play on a field?,baseball,what,4,sports,0.0,0.0,0.0,0.0
+138,dogru_video,video7556,what do men play on a field?,baseball,what,4,baseball,1.0,1.0,1.0,1.0
+138,top1,video7556,what do men play on a field?,baseball,what,4,baseball,1.0,1.0,1.0,1.0
+138,top3,video7556,what do men play on a field?,baseball,what,4,baseball,1.0,1.0,1.0,1.0
+139,videosuz,video8462,what is playing a video game?,someone,what,6,Interactive entertainment,0.0,0.0,0.0,0.0
+139,dogru_video,video8462,what is playing a video game?,someone,what,6,jeromehsf,0.0,0.0,0.0,0.0
+139,top1,video8462,what is playing a video game?,someone,what,6,player,0.0,0.0,0.0,1.0
+139,top3,video8462,what is playing a video game?,someone,what,6,player,0.0,0.0,0.0,1.0
+140,videosuz,video9336,what is moving fast on road hitting people and blocks away?,jeep,what,1,Car,0.0,0.0,0.0,0.0
+140,dogru_video,video9336,what is moving fast on road hitting people and blocks away?,jeep,what,1,jeep,1.0,1.0,1.0,1.0
+140,top1,video9336,what is moving fast on road hitting people and blocks away?,jeep,what,1,jeep,1.0,1.0,1.0,1.0
+140,top3,video9336,what is moving fast on road hitting people and blocks away?,jeep,what,1,concrete mixer,0.0,0.0,0.0,0.0
+141,videosuz,video7412,what is a male being shown talking about a man stopped at to pick up supplies on the journey he was on?,town,what,21,Supply stop,0.0,0.0,0.0,0.0
+141,dogru_video,video7412,what is a male being shown talking about a man stopped at to pick up supplies on the journey he was on?,town,what,21,holstein,0.0,0.0,0.0,0.0
+141,top1,video7412,what is a male being shown talking about a man stopped at to pick up supplies on the journey he was on?,town,what,21,grocery store,0.0,0.0,0.0,0.0
+141,top3,video7412,what is a male being shown talking about a man stopped at to pick up supplies on the journey he was on?,town,what,21,video 1,0.0,0.0,0.0,0.0
+142,videosuz,video8061,who is walking smelling the flowers on a tree?,man,who,31,no one,0.0,0.0,0.0,0.0
+142,dogru_video,video8061,who is walking smelling the flowers on a tree?,man,who,31,man,1.0,1.0,1.0,1.0
+142,top1,video8061,who is walking smelling the flowers on a tree?,man,who,31,no one,0.0,0.0,0.0,0.0
+142,top3,video8061,who is walking smelling the flowers on a tree?,man,who,31,no one,0.0,0.0,0.0,0.0
+143,videosuz,video7141,what are group of ladies doing?,walk,what,1,dancing,0.0,0.0,0.0,0.0
+143,dogru_video,video7141,what are group of ladies doing?,walk,what,1,sitting,0.0,0.0,0.0,0.0
+143,top1,video7141,what are group of ladies doing?,walk,what,1,sitting,0.0,0.0,0.0,0.0
+143,top3,video7141,what are group of ladies doing?,walk,what,1,walking down runway,0.0,0.0,1.0,0.0
+144,videosuz,video9909,what is an enthusiastic group of the much loved mario game doing?,learn,what,1,jumping,0.0,0.0,0.0,0.0
+144,dogru_video,video9909,what is an enthusiastic group of the much loved mario game doing?,learn,what,1,playing game,0.0,0.0,0.0,0.0
+144,top1,video9909,what is an enthusiastic group of the much loved mario game doing?,learn,what,1,playing game,0.0,0.0,0.0,0.0
+144,top3,video9909,what is an enthusiastic group of the much loved mario game doing?,learn,what,1,playing,0.0,0.0,0.0,0.0
+145,videosuz,video7169,what is a lady doing?,speak,what,1,sitting,0.0,0.0,0.0,0.0
+145,dogru_video,video7169,what is a lady doing?,speak,what,1,working,0.0,0.0,0.0,0.0
+145,top1,video7169,what is a lady doing?,speak,what,1,working,0.0,0.0,0.0,0.0
+145,top3,video7169,what is a lady doing?,speak,what,1,washing hands,0.0,0.0,0.0,0.0
+146,videosuz,video8921,what does a boy do online?,tutorial,what,11,"chat, game, browse, watch, learn,",0.0,0.0,0.0,1.0
+146,dogru_video,video8921,what does a boy do online?,tutorial,what,11,chat,0.0,0.0,0.0,0.0
+146,top1,video8921,what does a boy do online?,tutorial,what,11,chat,0.0,0.0,0.0,0.0
+146,top3,video8921,what does a boy do online?,tutorial,what,11,types,0.0,0.0,0.0,0.0
+147,videosuz,video8253,who attempts to slam dunk a basketball?,man,who,1,Player,0.0,0.0,0.0,1.0
+147,dogru_video,video8253,who attempts to slam dunk a basketball?,man,who,1,player,0.0,0.0,0.0,1.0
+147,top1,video8253,who attempts to slam dunk a basketball?,man,who,1,player,0.0,0.0,0.0,1.0
+147,top3,video8253,who attempts to slam dunk a basketball?,man,who,1,player in white jersey,0.0,0.0,0.0,0.0
+148,videosuz,video9516,what a group of people in a stadium wave?,flag,what,3,cheers,0.0,0.0,0.0,0.0
+148,dogru_video,video9516,what a group of people in a stadium wave?,flag,what,3,flags,0.0,0.0,1.0,1.0
+148,top1,video9516,what a group of people in a stadium wave?,flag,what,3,players,0.0,0.0,0.0,0.0
+148,top3,video9516,what a group of people in a stadium wave?,flag,what,3,flags,0.0,0.0,1.0,1.0
+149,videosuz,video8834,what is a man wearing a white shirt and a red apron standing in explaining how to cook a recipe?,kitchen,what,1,Chef,0.0,0.0,0.0,0.0
+149,dogru_video,video8834,what is a man wearing a white shirt and a red apron standing in explaining how to cook a recipe?,kitchen,what,1,kitchen,1.0,1.0,1.0,1.0
+149,top1,video8834,what is a man wearing a white shirt and a red apron standing in explaining how to cook a recipe?,kitchen,what,1,kitchen,1.0,1.0,1.0,1.0
+149,top3,video8834,what is a man wearing a white shirt and a red apron standing in explaining how to cook a recipe?,kitchen,what,1,Video 1,0.0,0.0,0.0,0.0
+150,videosuz,video8307,what is a nature video of a lake or a pond you can hear the nature and birds doing?,chirp,what,2,Birdsong Lake,0.0,0.0,0.0,0.0
+150,dogru_video,video8307,what is a nature video of a lake or a pond you can hear the nature and birds doing?,chirp,what,2,no,0.0,0.0,0.0,0.0
+150,top1,video8307,what is a nature video of a lake or a pond you can hear the nature and birds doing?,chirp,what,2,no,0.0,0.0,0.0,0.0
+150,top3,video8307,what is a nature video of a lake or a pond you can hear the nature and birds doing?,chirp,what,2,Video 2,0.0,0.0,0.0,0.0
+151,videosuz,video7790,who interrupts a man being interviewed by a news reporter?,man,who,1,Another man,0.0,1.0,1.0,0.0
+151,dogru_video,video7790,who interrupts a man being interviewed by a news reporter?,man,who,1,man with sign,0.0,1.0,1.0,0.0
+151,top1,video7790,who interrupts a man being interviewed by a news reporter?,man,who,1,man with sign,0.0,1.0,1.0,0.0
+151,top3,video7790,who interrupts a man being interviewed by a news reporter?,man,who,1,no one,0.0,0.0,0.0,0.0
+152,videosuz,video7365,what generated man and a woman are flirting?,computer,what,1,chemistry,0.0,0.0,0.0,0.0
+152,dogru_video,video7365,what generated man and a woman are flirting?,computer,what,1,no one,0.0,0.0,0.0,0.0
+152,top1,video7365,what generated man and a woman are flirting?,computer,what,1,no one,0.0,0.0,0.0,0.0
+152,top3,video7365,what generated man and a woman are flirting?,computer,what,1,no one,0.0,0.0,0.0,0.0
+153,videosuz,video8048,what discusses an event?,family,what,1,Narrative,0.0,0.0,0.0,0.0
+153,dogru_video,video8048,what discusses an event?,family,what,1,dinner,0.0,0.0,0.0,0.0
+153,top1,video8048,what discusses an event?,family,what,1,dinner,0.0,0.0,0.0,0.0
+153,top3,video8048,what discusses an event?,family,what,1,Video 3,0.0,0.0,0.0,0.0
+154,videosuz,video7787,who back was tackled?,running,who,1,back,0.0,0.0,0.0,0.0
+154,dogru_video,video7787,who back was tackled?,running,who,1,ryan howard,0.0,0.0,0.0,0.0
+154,top1,video7787,who back was tackled?,running,who,1,ryan howard,0.0,0.0,0.0,0.0
+154,top3,video7787,who back was tackled?,running,who,1,player in red jersey,0.0,0.0,0.0,0.0
+155,videosuz,video9511,what does the camera follow as it drives?,car,what,8,The camera follows the car as it drives.,0.0,1.0,1.0,1.0
+155,dogru_video,video9511,what does the camera follow as it drives?,car,what,8,car,1.0,1.0,1.0,1.0
+155,top1,video9511,what does the camera follow as it drives?,car,what,8,red car,0.0,1.0,1.0,1.0
+155,top3,video9511,what does the camera follow as it drives?,car,what,8,car,1.0,1.0,1.0,1.0
+156,videosuz,video7966,who is slicing potatoes?,man,who,1,chef,0.0,0.0,0.0,0.0
+156,dogru_video,video7966,who is slicing potatoes?,man,who,1,man,1.0,1.0,1.0,1.0
+156,top1,video7966,who is slicing potatoes?,man,who,1,man,1.0,1.0,1.0,1.0
+156,top3,video7966,who is slicing potatoes?,man,who,1,man,1.0,1.0,1.0,1.0
+157,videosuz,video8906,what is a woman doing?,look,what,2,standing,0.0,0.0,0.0,0.0
+157,dogru_video,video8906,what is a woman doing?,look,what,2,placing flowers,0.0,0.0,0.0,0.0
+157,top1,video8906,what is a woman doing?,look,what,2,watching tv,0.0,0.0,0.0,0.0
+157,top3,video8906,what is a woman doing?,look,what,2,speaking,0.0,0.0,0.0,0.0
+158,videosuz,video7227,what do a boy play?,guitar,what,45,games,0.0,0.0,0.0,0.0
+158,dogru_video,video7227,what do a boy play?,guitar,what,45,guitar,1.0,1.0,1.0,1.0
+158,top1,video7227,what do a boy play?,guitar,what,45,guitar,1.0,1.0,1.0,1.0
+158,top3,video7227,what do a boy play?,guitar,what,45,guitar,1.0,1.0,1.0,1.0
+159,videosuz,video7358,what is video of athletes doing?,perform,what,24,Training,0.0,0.0,0.0,0.0
+159,dogru_video,video7358,what is video of athletes doing?,perform,what,24,playing sports,0.0,0.0,0.0,0.0
+159,top1,video7358,what is video of athletes doing?,perform,what,24,playing basketball,0.0,0.0,0.0,0.0
+159,top3,video7358,what is video of athletes doing?,perform,what,24,playing sports,0.0,0.0,0.0,0.0
+160,videosuz,video9811,how many men talk in a control room?,two,how,2,depends on the situation,0.0,0.0,0.0,0.0
+160,dogru_video,video9811,how many men talk in a control room?,two,how,2,2,0.0,0.0,0.0,1.0
+160,top1,video9811,how many men talk in a control room?,two,how,2,2,0.0,0.0,0.0,1.0
+160,top3,video9811,how many men talk in a control room?,two,how,2,2,0.0,0.0,0.0,1.0
+161,videosuz,video7156,what is singing?,band,what,1,Vocal expression,0.0,0.0,0.0,0.0
+161,dogru_video,video7156,what is singing?,band,what,1,man,0.0,0.0,0.0,0.0
+161,top1,video7156,what is singing?,band,what,1,man,0.0,0.0,0.0,0.0
+161,top3,video7156,what is singing?,band,what,1,man,0.0,0.0,0.0,0.0
+162,videosuz,video8111,who shows two computer monitors about a tool he uses while playing a game?,man,who,6,Dota 2 player,0.0,0.0,0.0,0.0
+162,dogru_video,video8111,who shows two computer monitors about a tool he uses while playing a game?,man,who,6,no one,0.0,0.0,0.0,0.0
+162,top1,video8111,who shows two computer monitors about a tool he uses while playing a game?,man,who,6,man in black shirt,0.0,1.0,1.0,1.0
+162,top3,video8111,who shows two computer monitors about a tool he uses while playing a game?,man,who,6,man in plaid shirt,0.0,1.0,1.0,1.0
+163,videosuz,video8864,what is a man doing?,report,what,1,standing,0.0,0.0,0.0,0.0
+163,dogru_video,video8864,what is a man doing?,report,what,1,talking,0.0,0.0,0.0,0.0
+163,top1,video8864,what is a man doing?,report,what,1,talking,0.0,0.0,0.0,0.0
+163,top3,video8864,what is a man doing?,report,what,1,talking,0.0,0.0,0.0,0.0
+164,videosuz,video9735,what do many potatoes move through?,machinery,what,1,tubers,0.0,0.0,0.0,0.0
+164,dogru_video,video9735,what do many potatoes move through?,machinery,what,1,grater,0.0,0.0,0.0,0.0
+164,top1,video9735,what do many potatoes move through?,machinery,what,1,grater,0.0,0.0,0.0,0.0
+164,top3,video9735,what do many potatoes move through?,machinery,what,1,grater,0.0,0.0,0.0,0.0
+165,videosuz,video8860,who is commentating over the video game world of warcraft?,man,who,223,"Various commentators, depending on the event or broadcast.",0.0,0.0,0.0,0.0
+165,dogru_video,video8860,who is commentating over the video game world of warcraft?,man,who,223,no one,0.0,0.0,0.0,0.0
+165,top1,video8860,who is commentating over the video game world of warcraft?,man,who,223,no one,0.0,0.0,0.0,0.0
+165,top3,video8860,who is commentating over the video game world of warcraft?,man,who,223,esaxel,0.0,0.0,0.0,0.0
+166,videosuz,video7356,what is a car advertised for by a woman?,sale,what,1,not a car,0.0,0.0,0.0,0.0
+166,dogru_video,video7356,what is a car advertised for by a woman?,sale,what,1,carfax vehicle history report,0.0,0.0,0.0,0.0
+166,top1,video7356,what is a car advertised for by a woman?,sale,what,1,carfax vehicle history report,0.0,0.0,0.0,0.0
+166,top3,video7356,what is a car advertised for by a woman?,sale,what,1,new car,0.0,0.0,0.0,0.0
+167,videosuz,video8442,how many people are walking?,two,how,63,3,0.0,0.0,0.0,0.0
+167,dogru_video,video8442,how many people are walking?,two,how,63,2,0.0,0.0,0.0,1.0
+167,top1,video8442,how many people are walking?,two,how,63,0,0.0,0.0,0.0,0.0
+167,top3,video8442,how many people are walking?,two,how,63,0,0.0,0.0,0.0,0.0
+168,videosuz,video8245,what is a woman driving?,motorbike,what,57,A woman driving is a female driver.,0.0,0.0,0.0,0.0
+168,dogru_video,video8245,what is a woman driving?,motorbike,what,57,no woman driving,0.0,0.0,0.0,0.0
+168,top1,video8245,what is a woman driving?,motorbike,what,57,no woman driving,0.0,0.0,0.0,0.0
+168,top3,video8245,what is a woman driving?,motorbike,what,57,no woman driving,0.0,0.0,0.0,0.0
+169,videosuz,video9831,what is a group of people doing?,kayak,what,1,collaborating,0.0,0.0,0.0,0.0
+169,dogru_video,video9831,what is a group of people doing?,kayak,what,1,kayaking,0.0,0.0,1.0,1.0
+169,top1,video9831,what is a group of people doing?,kayak,what,1,kayaking,0.0,0.0,1.0,1.0
+169,top3,video9831,what is a group of people doing?,kayak,what,1,kayaking,0.0,0.0,1.0,1.0
+170,videosuz,video7820,who is talking about having problems with an alternator in a car engine?,man,who,1,Driver,0.0,0.0,0.0,0.0
+170,dogru_video,video7820,who is talking about having problems with an alternator in a car engine?,man,who,1,man,1.0,1.0,1.0,1.0
+170,top1,video7820,who is talking about having problems with an alternator in a car engine?,man,who,1,man,1.0,1.0,1.0,1.0
+170,top3,video7820,who is talking about having problems with an alternator in a car engine?,man,who,1,man in black shirt,0.0,1.0,1.0,1.0
+171,videosuz,video9975,what is a man doing?,point,what,1,standing,0.0,0.0,0.0,0.0
+171,dogru_video,video9975,what is a man doing?,point,what,1,no man,0.0,0.0,0.0,0.0
+171,top1,video9975,what is a man doing?,point,what,1,no man,0.0,0.0,0.0,0.0
+171,top3,video9975,what is a man doing?,point,what,1,driving,0.0,0.0,0.0,0.0
+172,videosuz,video9330,what is a guy playing a guitar on?,farm,what,1,stage,0.0,0.0,0.0,0.0
+172,dogru_video,video9330,what is a guy playing a guitar on?,farm,what,1,farm,1.0,1.0,1.0,1.0
+172,top1,video9330,what is a guy playing a guitar on?,farm,what,1,farm,1.0,1.0,1.0,1.0
+172,top3,video9330,what is a guy playing a guitar on?,farm,what,1,roof,0.0,0.0,0.0,0.0
+173,videosuz,video7615,what is a man riding on in ground?,horse,what,1,horse,1.0,1.0,1.0,1.0
+173,dogru_video,video7615,what is a man riding on in ground?,horse,what,1,horse,1.0,1.0,1.0,1.0
+173,top1,video7615,what is a man riding on in ground?,horse,what,1,horse,1.0,1.0,1.0,1.0
+173,top3,video7615,what is a man riding on in ground?,horse,what,1,horse,1.0,1.0,1.0,1.0
+174,videosuz,video9522,what does robin williams doing stand up?,comedy,what,9,He was doing stand-up comedy.,0.0,1.0,1.0,1.0
+174,dogru_video,video9522,what does robin williams doing stand up?,comedy,what,9,talking,0.0,0.0,0.0,0.0
+174,top1,video9522,what does robin williams doing stand up?,comedy,what,9,talking,0.0,0.0,0.0,0.0
+174,top3,video9522,what does robin williams doing stand up?,comedy,what,9,not a question,0.0,0.0,0.0,0.0
+175,videosuz,video9778,who speaks to the judges on the tv show the voice?,boy,who,3,Coaches,0.0,0.0,0.0,0.0
+175,dogru_video,video9778,who speaks to the judges on the tv show the voice?,boy,who,3,contestant,0.0,0.0,0.0,0.0
+175,top1,video9778,who speaks to the judges on the tv show the voice?,boy,who,3,contestant,0.0,0.0,0.0,0.0
+175,top3,video9778,who speaks to the judges on the tv show the voice?,boy,who,3,contestant,0.0,0.0,0.0,0.0
+176,videosuz,video8078,what is guy doing?,work,what,2,standing,0.0,0.0,0.0,0.0
+176,dogru_video,video8078,what is guy doing?,work,what,2,measuring,0.0,0.0,0.0,0.0
+176,top1,video8078,what is guy doing?,work,what,2,fighting snakes,0.0,0.0,0.0,0.0
+176,top3,video8078,what is guy doing?,work,what,2,standing,0.0,0.0,0.0,0.0
+177,videosuz,video7845,what does a woman cut up while then draining kidney beans?,leafy,what,1,nothing,0.0,0.0,0.0,0.0
+177,dogru_video,video7845,what does a woman cut up while then draining kidney beans?,leafy,what,1,lettuce,0.0,0.0,0.0,1.0
+177,top1,video7845,what does a woman cut up while then draining kidney beans?,leafy,what,1,lettuce,0.0,0.0,0.0,1.0
+177,top3,video7845,what does a woman cut up while then draining kidney beans?,leafy,what,1,lettuce,0.0,0.0,0.0,1.0
+178,videosuz,video7165,what is someone doing?,cook,what,6,working,0.0,0.0,0.0,0.0
+178,dogru_video,video7165,what is someone doing?,cook,what,6,mixing,0.0,0.0,0.0,1.0
+178,top1,video7165,what is someone doing?,cook,what,6,cooking,0.0,0.0,1.0,1.0
+178,top3,video7165,what is someone doing?,cook,what,6,cooking,0.0,0.0,1.0,1.0
+179,videosuz,video8913,who makes the catch over the defender?,player,who,7,catcher,0.0,0.0,0.0,0.0
+179,dogru_video,video8913,who makes the catch over the defender?,player,who,7,player,1.0,1.0,1.0,1.0
+179,top1,video8913,who makes the catch over the defender?,player,who,7,player in green,0.0,1.0,1.0,1.0
+179,top3,video8913,who makes the catch over the defender?,player,who,7,david johnson,0.0,0.0,0.0,0.0
+180,videosuz,video8322,who is getting trained to ride a bicycle with failure attempts?,woman,who,1,children,0.0,0.0,0.0,0.0
+180,dogru_video,video8322,who is getting trained to ride a bicycle with failure attempts?,woman,who,1,woman,1.0,1.0,1.0,1.0
+180,top1,video8322,who is getting trained to ride a bicycle with failure attempts?,woman,who,1,woman,1.0,1.0,1.0,1.0
+180,top3,video8322,who is getting trained to ride a bicycle with failure attempts?,woman,who,1,woman,1.0,1.0,1.0,1.0
+181,videosuz,video8257,what is talking about how to avoid injury in a lab?,male,what,26,Safety protocols,0.0,0.0,0.0,0.0
+181,dogru_video,video8257,what is talking about how to avoid injury in a lab?,male,what,26,man,0.0,0.0,0.0,0.0
+181,top1,video8257,what is talking about how to avoid injury in a lab?,male,what,26,not in video,0.0,0.0,0.0,0.0
+181,top3,video8257,what is talking about how to avoid injury in a lab?,male,what,26,Video 2,0.0,0.0,0.0,0.0
+182,videosuz,video9358,who surveys?,speaker,who,22,Surveyors,0.0,0.0,0.0,0.0
+182,dogru_video,video9358,who surveys?,speaker,who,22,chrysler,0.0,0.0,0.0,0.0
+182,top1,video9358,who surveys?,speaker,who,22,Eva,0.0,0.0,0.0,0.0
+182,top3,video9358,who surveys?,speaker,who,22,man,0.0,0.0,0.0,0.0
+183,videosuz,video8335,what is doing?,rush,what,2,nothing,0.0,0.0,0.0,0.0
+183,dogru_video,video8335,what is doing?,rush,what,2,walking,0.0,0.0,0.0,0.0
+183,top1,video8335,what is doing?,rush,what,2,swimming,0.0,0.0,0.0,0.0
+183,top3,video8335,what is doing?,rush,what,2,waterfall,0.0,0.0,0.0,0.0
+184,videosuz,video9222,what is a young person evaluated on?,gameshow,what,5,Performance,0.0,0.0,0.0,0.0
+184,dogru_video,video9222,what is a young person evaluated on?,gameshow,what,5,singing,0.0,0.0,0.0,0.0
+184,top1,video9222,what is a young person evaluated on?,gameshow,what,5,voice,0.0,0.0,0.0,0.0
+184,top3,video9222,what is a young person evaluated on?,gameshow,what,5,voice,0.0,0.0,0.0,0.0
+185,videosuz,video8899,who talks about food?,woman,who,64,Eater,0.0,0.0,0.0,0.0
+185,dogru_video,video8899,who talks about food?,woman,who,64,woman in white shirt,0.0,1.0,1.0,1.0
+185,top1,video8899,who talks about food?,woman,who,64,woman,1.0,1.0,1.0,1.0
+185,top3,video8899,who talks about food?,woman,who,64,none,0.0,0.0,0.0,0.0
+186,videosuz,video9015,who is with many ingredient its been placed in the plate?,burger,who,1,Dish,0.0,0.0,0.0,0.0
+186,dogru_video,video9015,who is with many ingredient its been placed in the plate?,burger,who,1,burger,1.0,1.0,1.0,1.0
+186,top1,video9015,who is with many ingredient its been placed in the plate?,burger,who,1,burger,1.0,1.0,1.0,1.0
+186,top3,video9015,who is with many ingredient its been placed in the plate?,burger,who,1,no one,0.0,0.0,0.0,0.0
+187,videosuz,video8444,how many ladies are marinating the chicken pieces by adding salt to it?,two,how,1,0,0.0,0.0,0.0,0.0
+187,dogru_video,video8444,how many ladies are marinating the chicken pieces by adding salt to it?,two,how,1,one,0.0,0.0,0.0,0.0
+187,top1,video8444,how many ladies are marinating the chicken pieces by adding salt to it?,two,how,1,one,0.0,0.0,0.0,0.0
+187,top3,video8444,how many ladies are marinating the chicken pieces by adding salt to it?,two,how,1,0,0.0,0.0,0.0,0.0
+188,videosuz,video7234,what do two men and a woman all dressed in black discuss?,bankruptcy,what,1,mystery,0.0,0.0,0.0,0.0
+188,dogru_video,video7234,what do two men and a woman all dressed in black discuss?,bankruptcy,what,1,boring,0.0,0.0,0.0,0.0
+188,top1,video7234,what do two men and a woman all dressed in black discuss?,bankruptcy,what,1,boring,0.0,0.0,0.0,0.0
+188,top3,video7234,what do two men and a woman all dressed in black discuss?,bankruptcy,what,1,nothing,0.0,0.0,0.0,0.0
+189,videosuz,video8924,what is a guy doing?,talk,what,11,standing,0.0,0.0,0.0,0.0
+189,dogru_video,video8924,what is a guy doing?,talk,what,11,no one,0.0,0.0,0.0,0.0
+189,top1,video8924,what is a guy doing?,talk,what,11,talking,0.0,0.0,1.0,1.0
+189,top3,video8924,what is a guy doing?,talk,what,11,talking,0.0,0.0,1.0,1.0
+190,videosuz,video7355,what do a graphic with a dinosaur and hand advertise an upcoming movie on?,screen,what,1,dinosaur movie,0.0,0.0,0.0,0.0
+190,dogru_video,video7355,what do a graphic with a dinosaur and hand advertise an upcoming movie on?,screen,what,1,thanksgiving,0.0,0.0,0.0,0.0
+190,top1,video7355,what do a graphic with a dinosaur and hand advertise an upcoming movie on?,screen,what,1,thanksgiving,0.0,0.0,0.0,0.0
+190,top3,video7355,what do a graphic with a dinosaur and hand advertise an upcoming movie on?,screen,what,1,the good dinosaur,0.0,0.0,0.0,0.0
+191,videosuz,video7772,what is a man doing?,play,what,2,standing,0.0,0.0,0.0,0.0
+191,dogru_video,video7772,what is a man doing?,play,what,2,drumming,0.0,0.0,0.0,0.0
+191,top1,video7772,what is a man doing?,play,what,2,conducting,0.0,0.0,0.0,0.0
+191,top3,video7772,what is a man doing?,play,what,2,drumming,0.0,0.0,0.0,0.0
+192,videosuz,video7118,what is a woman sleeping in a bed in?,bedroom,what,18,bed,0.0,0.0,0.0,0.0
+192,dogru_video,video7118,what is a woman sleeping in a bed in?,bedroom,what,18,blanket,0.0,0.0,0.0,0.0
+192,top1,video7118,what is a woman sleeping in a bed in?,bedroom,what,18,bedroom,1.0,1.0,1.0,1.0
+192,top3,video7118,what is a woman sleeping in a bed in?,bedroom,what,18,bedroom,1.0,1.0,1.0,1.0
+193,videosuz,video7230,what is a girl doing?,sit,what,2,standing,0.0,0.0,0.0,0.0
+193,dogru_video,video7230,what is a girl doing?,sit,what,2,sitting in stroller,0.0,0.0,1.0,0.0
+193,top1,video7230,what is a girl doing?,sit,what,2,pushing stroller,0.0,0.0,0.0,0.0
+193,top3,video7230,what is a girl doing?,sit,what,2,pushing stroller,0.0,0.0,0.0,0.0
+194,videosuz,video9228,what is a man tries to improve his life after doing?,spend,what,28,wrong things,0.0,0.0,0.0,0.0
+194,dogru_video,video9228,what is a man tries to improve his life after doing?,spend,what,28,air crash investigation,0.0,0.0,0.0,0.0
+194,top1,video9228,what is a man tries to improve his life after doing?,spend,what,28,nothing,0.0,0.0,0.0,0.0
+194,top3,video9228,what is a man tries to improve his life after doing?,spend,what,28,driving,0.0,0.0,0.0,0.0
+195,videosuz,video8493,what excites the audience?,bear,what,1,Emotion,0.0,0.0,0.0,0.0
+195,dogru_video,video8493,what excites the audience?,bear,what,1,the water,0.0,0.0,0.0,0.0
+195,top1,video8493,what excites the audience?,bear,what,1,the water,0.0,0.0,0.0,0.0
+195,top3,video8493,what excites the audience?,bear,what,1,waterfall,0.0,0.0,0.0,0.0
+196,videosuz,video7350,what did snake keep in?,container,what,1,cage,0.0,0.0,0.0,1.0
+196,dogru_video,video7350,what did snake keep in?,container,what,1,plastic container,0.0,1.0,1.0,1.0
+196,top1,video7350,what did snake keep in?,container,what,1,plastic container,0.0,1.0,1.0,1.0
+196,top3,video7350,what did snake keep in?,container,what,1,plastic container,0.0,1.0,1.0,1.0
+197,videosuz,video9023,who is talking to a man?,woman,who,12,woman,1.0,1.0,1.0,1.0
+197,dogru_video,video9023,who is talking to a man?,woman,who,12,woman,1.0,1.0,1.0,1.0
+197,top1,video9023,who is talking to a man?,woman,who,12,woman,1.0,1.0,1.0,1.0
+197,top3,video9023,who is talking to a man?,woman,who,12,woman,1.0,1.0,1.0,1.0
+198,videosuz,video7849,what is a red haired woman in a room holding?,parrot,what,1,nothing,0.0,0.0,0.0,0.0
+198,dogru_video,video7849,what is a red haired woman in a room holding?,parrot,what,1,green leaf,0.0,0.0,0.0,0.0
+198,top1,video7849,what is a red haired woman in a room holding?,parrot,what,1,green leaf,0.0,0.0,0.0,0.0
+198,top3,video7849,what is a red haired woman in a room holding?,parrot,what,1,green leaf,0.0,0.0,0.0,0.0
+199,videosuz,video9305,what is a goal?,soccer,what,3,Objective,0.0,0.0,0.0,0.0
+199,dogru_video,video9305,what is a goal?,soccer,what,3,score,0.0,0.0,0.0,0.0
+199,top1,video9305,what is a goal?,soccer,what,3,score,0.0,0.0,0.0,0.0
+199,top3,video9305,what is a goal?,soccer,what,3,score,0.0,0.0,0.0,0.0
+200,videosuz,video8814,who sings on stage in a tv show?,woman,who,9,Guest performer,0.0,0.0,0.0,0.0
+200,dogru_video,video8814,who sings on stage in a tv show?,woman,who,9,singer,0.0,0.0,0.0,0.0
+200,top1,video8814,who sings on stage in a tv show?,woman,who,9,girl,0.0,0.0,0.0,1.0
+200,top3,video8814,who sings on stage in a tv show?,woman,who,9,Video 1,0.0,0.0,0.0,0.0
+201,videosuz,video7413,how many guys are talking about something which is very important?,two,how,4,One,0.0,0.0,0.0,0.0
+201,dogru_video,video7413,how many guys are talking about something which is very important?,two,how,4,2,0.0,0.0,0.0,1.0
+201,top1,video7413,how many guys are talking about something which is very important?,two,how,4,2,0.0,0.0,0.0,1.0
+201,top3,video7413,how many guys are talking about something which is very important?,two,how,4,3,0.0,0.0,0.0,0.0
+202,videosuz,video9828,what is assorted people are shown doing?,hold,what,1,various activities,0.0,0.0,0.0,0.0
+202,dogru_video,video9828,what is assorted people are shown doing?,hold,what,1,holding pets,0.0,0.0,1.0,0.0
+202,top1,video9828,what is assorted people are shown doing?,hold,what,1,holding pets,0.0,0.0,1.0,0.0
+202,top3,video9828,what is assorted people are shown doing?,hold,what,1,holding pets,0.0,0.0,1.0,0.0
+203,videosuz,video7610,what is the person talks about gravity and the weight lifter doing?,fight,what,1,gravity is pulling down on the weight lifter,0.0,0.0,0.0,0.0
+203,dogru_video,video7610,what is the person talks about gravity and the weight lifter doing?,fight,what,1,lifting weights,0.0,0.0,0.0,0.0
+203,top1,video7610,what is the person talks about gravity and the weight lifter doing?,fight,what,1,lifting weights,0.0,0.0,0.0,0.0
+203,top3,video7610,what is the person talks about gravity and the weight lifter doing?,fight,what,1,lifting weights,0.0,0.0,0.0,0.0
+204,videosuz,video7597,what is a man describing as he drives it?,car,what,2,The road ahead.,0.0,0.0,0.0,0.0
+204,dogru_video,video7597,what is a man describing as he drives it?,car,what,2,car,1.0,1.0,1.0,1.0
+204,top1,video7597,what is a man describing as he drives it?,car,what,2,car,1.0,1.0,1.0,1.0
+204,top3,video7597,what is a man describing as he drives it?,car,what,2,car,1.0,1.0,1.0,1.0
+205,videosuz,video8074,what is a woman sitting in?,restaurant,what,4,chair,0.0,0.0,0.0,0.0
+205,dogru_video,video8074,what is a woman sitting in?,restaurant,what,4,chair,0.0,0.0,0.0,0.0
+205,top1,video8074,what is a woman sitting in?,restaurant,what,4,chair,0.0,0.0,0.0,0.0
+205,top3,video8074,what is a woman sitting in?,restaurant,what,4,chair,0.0,0.0,0.0,0.0
+206,videosuz,video9205,what is a person in blue color dress doing?,wear,what,1,standing,0.0,0.0,0.0,0.0
+206,dogru_video,video9205,what is a person in blue color dress doing?,wear,what,1,none,0.0,0.0,0.0,0.0
+206,top1,video9205,what is a person in blue color dress doing?,wear,what,1,none,0.0,0.0,0.0,0.0
+206,top3,video9205,what is a person in blue color dress doing?,wear,what,1,talking,0.0,0.0,0.0,0.0
+207,videosuz,video9579,how many men are talking using kids voices?,two,how,91,0,0.0,0.0,0.0,0.0
+207,dogru_video,video9579,how many men are talking using kids voices?,two,how,91,0,0.0,0.0,0.0,0.0
+207,top1,video9579,how many men are talking using kids voices?,two,how,91,0,0.0,0.0,0.0,0.0
+207,top3,video9579,how many men are talking using kids voices?,two,how,91,0,0.0,0.0,0.0,0.0
+208,videosuz,video8879,what does a boy and girl going on an auto while the boy speaks something and girl start?,smile,what,1,girl starts car,0.0,0.0,0.0,0.0
+208,dogru_video,video8879,what does a boy and girl going on an auto while the boy speaks something and girl start?,smile,what,1,girl start talking,0.0,0.0,0.0,0.0
+208,top1,video8879,what does a boy and girl going on an auto while the boy speaks something and girl start?,smile,what,1,girl start talking,0.0,0.0,0.0,0.0
+208,top3,video8879,what does a boy and girl going on an auto while the boy speaks something and girl start?,smile,what,1,girl start talking,0.0,0.0,0.0,0.0
+209,videosuz,video9458,what is a person doing?,demonstrate,what,270,standing,0.0,0.0,0.0,0.0
+209,dogru_video,video9458,what is a person doing?,demonstrate,what,270,selecting a relationship,0.0,0.0,0.0,0.0
+209,top1,video9458,what is a person doing?,demonstrate,what,270,sitting,0.0,0.0,0.0,0.0
+209,top3,video9458,what is a person doing?,demonstrate,what,270,playing video game,0.0,0.0,0.0,0.0
+210,videosuz,video8328,what is an coloured paper rotating and machine doing?,display,what,92,Printing,0.0,0.0,0.0,0.0
+210,dogru_video,video8328,what is an coloured paper rotating and machine doing?,display,what,92,rotating,0.0,0.0,0.0,0.0
+210,top1,video8328,what is an coloured paper rotating and machine doing?,display,what,92,nothing,0.0,0.0,0.0,0.0
+210,top3,video8328,what is an coloured paper rotating and machine doing?,display,what,92,no machine,0.0,0.0,0.0,0.0
+211,videosuz,video7976,who is playing an electric guitar?,boy,who,1,The guitarist,0.0,0.0,0.0,0.0
+211,dogru_video,video7976,who is playing an electric guitar?,boy,who,1,boy,1.0,1.0,1.0,1.0
+211,top1,video7976,who is playing an electric guitar?,boy,who,1,boy,1.0,1.0,1.0,1.0
+211,top3,video7976,who is playing an electric guitar?,boy,who,1,boy in video 1,0.0,1.0,1.0,1.0
+212,videosuz,video7061,what are swimming in the aquarium?,orange,what,1,fish,0.0,0.0,0.0,0.0
+212,dogru_video,video7061,what are swimming in the aquarium?,orange,what,1,fish,0.0,0.0,0.0,0.0
+212,top1,video7061,what are swimming in the aquarium?,orange,what,1,fish,0.0,0.0,0.0,0.0
+212,top3,video7061,what are swimming in the aquarium?,orange,what,1,fish,0.0,0.0,0.0,0.0
+213,videosuz,video8323,what is one video downloading is cat sitting like an men?,video,what,1,No such video exists.,0.0,1.0,1.0,0.0
+213,dogru_video,video8323,what is one video downloading is cat sitting like an men?,video,what,1,no,0.0,0.0,0.0,0.0
+213,top1,video8323,what is one video downloading is cat sitting like an men?,video,what,1,no,0.0,0.0,0.0,0.0
+213,top3,video8323,what is one video downloading is cat sitting like an men?,video,what,1,Video 1,0.0,1.0,1.0,1.0
+214,videosuz,video8494,what is a woman reporting on?,celebrity,what,304,unspecified,0.0,0.0,0.0,0.0
+214,dogru_video,video8494,what is a woman reporting on?,celebrity,what,304,kim k caught cheating?,0.0,0.0,0.0,0.0
+214,top1,video8494,what is a woman reporting on?,celebrity,what,304,ways to use baby products for beauty,0.0,0.0,0.0,0.0
+214,top3,video8494,what is a woman reporting on?,celebrity,what,304,baby products for beauty,0.0,0.0,0.0,0.0
+215,videosuz,video9731,what is a girl wearing black tops and white color mixer mixing something on?,table,what,2,mixer,0.0,0.0,0.0,0.0
+215,dogru_video,video9731,what is a girl wearing black tops and white color mixer mixing something on?,table,what,2,table,1.0,1.0,1.0,1.0
+215,top1,video9731,what is a girl wearing black tops and white color mixer mixing something on?,table,what,2,table,1.0,1.0,1.0,1.0
+215,top3,video9731,what is a girl wearing black tops and white color mixer mixing something on?,table,what,2,table,1.0,1.0,1.0,1.0
+216,videosuz,video7728,what do a movie scene of old man in white dress color cloth drinking tea and girl making a call giving volume to radio displaying on?,screen,what,67,TV screen,0.0,1.0,1.0,1.0
+216,dogru_video,video7728,what do a movie scene of old man in white dress color cloth drinking tea and girl making a call giving volume to radio displaying on?,screen,what,67,black and white,0.0,0.0,0.0,0.0
+216,top1,video7728,what do a movie scene of old man in white dress color cloth drinking tea and girl making a call giving volume to radio displaying on?,screen,what,67,nothing,0.0,0.0,0.0,0.0
+216,top3,video7728,what do a movie scene of old man in white dress color cloth drinking tea and girl making a call giving volume to radio displaying on?,screen,what,67,not a question,0.0,0.0,0.0,0.0
+217,videosuz,video9509,who very interested to explain about some beauty matter?,girl,who,50,Beauty expert,0.0,0.0,0.0,0.0
+217,dogru_video,video9509,who very interested to explain about some beauty matter?,girl,who,50,lauren,0.0,0.0,0.0,0.0
+217,top1,video9509,who very interested to explain about some beauty matter?,girl,who,50,woman,0.0,0.0,0.0,1.0
+217,top3,video9509,who very interested to explain about some beauty matter?,girl,who,50,RaeTip,0.0,0.0,0.0,0.0
+218,videosuz,video8514,who is slicing the vegetables?,person,who,1,chef,0.0,0.0,0.0,0.0
+218,dogru_video,video8514,who is slicing the vegetables?,person,who,1,person,1.0,1.0,1.0,1.0
+218,top1,video8514,who is slicing the vegetables?,person,who,1,person,1.0,1.0,1.0,1.0
+218,top3,video8514,who is slicing the vegetables?,person,who,1,woman,0.0,0.0,0.0,1.0
+219,videosuz,video7174,what is a man rinsing there is quite green?,lift,what,7,man rinsing green is a phrase that doesn't,0.0,0.0,0.0,0.0
+219,dogru_video,video7174,what is a man rinsing there is quite green?,lift,what,7,no man rinsing,0.0,0.0,0.0,0.0
+219,top1,video7174,what is a man rinsing there is quite green?,lift,what,7,no man rinsing there is quite green,0.0,0.0,0.0,0.0
+219,top3,video7174,what is a man rinsing there is quite green?,lift,what,7,no man rinsing there is quite green,0.0,0.0,0.0,0.0
+220,videosuz,video9233,who gives a speech about oppressed people?,president,who,30,Martin Luther King Jr.,0.0,0.0,0.0,0.0
+220,dogru_video,video9233,who gives a speech about oppressed people?,president,who,30,obama,0.0,0.0,0.0,0.0
+220,top1,video9233,who gives a speech about oppressed people?,president,who,30,man,0.0,0.0,0.0,0.0
+220,top3,video9233,who gives a speech about oppressed people?,president,who,30,man in blue shirt,0.0,0.0,0.0,0.0
+221,videosuz,video8073,who is singing a song while standing on a fire escape?,woman,who,1,Joni Mitchell,0.0,0.0,0.0,0.0
+221,dogru_video,video8073,who is singing a song while standing on a fire escape?,woman,who,1,Lady Gaga,0.0,0.0,0.0,0.0
+221,top1,video8073,who is singing a song while standing on a fire escape?,woman,who,1,Lady Gaga,0.0,0.0,0.0,0.0
+221,top3,video8073,who is singing a song while standing on a fire escape?,woman,who,1,Lady Gaga,0.0,0.0,0.0,0.0
+222,videosuz,video9229,what is clip of people doing?,eat,what,2,clipping,0.0,0.0,0.0,0.0
+222,dogru_video,video9229,what is clip of people doing?,eat,what,2,eating,0.0,0.0,1.0,1.0
+222,top1,video9229,what is clip of people doing?,eat,what,2,talking,0.0,0.0,0.0,0.0
+222,top3,video9229,what is clip of people doing?,eat,what,2,eating,0.0,0.0,1.0,1.0
+223,videosuz,video7171,what stands in front of a plexiglas podium?,britney,what,6,speaker,0.0,0.0,0.0,0.0
+223,dogru_video,video7171,what stands in front of a plexiglas podium?,britney,what,6,woman,0.0,0.0,0.0,0.0
+223,top1,video7171,what stands in front of a plexiglas podium?,britney,what,6,woman,0.0,0.0,0.0,0.0
+223,top3,video7171,what stands in front of a plexiglas podium?,britney,what,6,woman,0.0,0.0,0.0,0.0
+224,videosuz,video7590,what is a boy and old man doing?,touch,what,3,hugging,0.0,0.0,0.0,0.0
+224,dogru_video,video7590,what is a boy and old man doing?,touch,what,3,hugging,0.0,0.0,0.0,0.0
+224,top1,video7590,what is a boy and old man doing?,touch,what,3,talking,0.0,0.0,0.0,0.0
+224,top3,video7590,what is a boy and old man doing?,touch,what,3,hugging,0.0,0.0,0.0,0.0
+225,videosuz,video8673,who talks about the spongebob squarepants cartoon?,man,who,1,SpongeBob SquarePants fans,0.0,0.0,0.0,0.0
+225,dogru_video,video8673,who talks about the spongebob squarepants cartoon?,man,who,1,man,1.0,1.0,1.0,1.0
+225,top1,video8673,who talks about the spongebob squarepants cartoon?,man,who,1,man,1.0,1.0,1.0,1.0
+225,top3,video8673,who talks about the spongebob squarepants cartoon?,man,who,1,man,1.0,1.0,1.0,1.0
+226,videosuz,video9309,what is a person doing?,show,what,1,standing,0.0,0.0,0.0,0.0
+226,dogru_video,video9309,what is a person doing?,show,what,1,eating,0.0,0.0,0.0,0.0
+226,top1,video9309,what is a person doing?,show,what,1,eating,0.0,0.0,0.0,0.0
+226,top3,video9309,what is a person doing?,show,what,1,eating,0.0,0.0,0.0,0.0
+227,videosuz,video8682,what is a man talking in the room?,thing,what,7,talking,0.0,0.0,0.0,0.0
+227,dogru_video,video8682,what is a man talking in the room?,thing,what,7,computing forever,0.0,0.0,0.0,0.0
+227,top1,video8682,what is a man talking in the room?,thing,what,7,man,0.0,0.0,0.0,0.0
+227,top3,video8682,what is a man talking in the room?,thing,what,7,video 2,0.0,0.0,0.0,0.0
+228,videosuz,video7797,who swims laps in a swimming pool that looks to be cool and refreshing?,man,who,2,swimmer,0.0,0.0,0.0,1.0
+228,dogru_video,video7797,who swims laps in a swimming pool that looks to be cool and refreshing?,man,who,2,man,1.0,1.0,1.0,1.0
+228,top1,video7797,who swims laps in a swimming pool that looks to be cool and refreshing?,man,who,2,swimmer,0.0,0.0,0.0,1.0
+228,top3,video7797,who swims laps in a swimming pool that looks to be cool and refreshing?,man,who,2,woman,0.0,0.0,0.0,0.0
+229,videosuz,video7214,what does a man play?,video,what,1,games,0.0,0.0,0.0,0.0
+229,dogru_video,video7214,what does a man play?,video,what,1,video game,0.0,1.0,1.0,0.0
+229,top1,video7214,what does a man play?,video,what,1,video game,0.0,1.0,1.0,0.0
+229,top3,video7214,what does a man play?,video,what,1,video game,0.0,1.0,1.0,0.0
+230,videosuz,video9603,what is a lady looks through her purse for a phone then answers it doing?,talk,what,2,answering a call,0.0,0.0,0.0,1.0
+230,dogru_video,video9603,what is a lady looks through her purse for a phone then answers it doing?,talk,what,2,talking,0.0,0.0,1.0,1.0
+230,top1,video9603,what is a lady looks through her purse for a phone then answers it doing?,talk,what,2,talking,0.0,0.0,1.0,1.0
+230,top3,video9603,what is a lady looks through her purse for a phone then answers it doing?,talk,what,2,talking,0.0,0.0,1.0,1.0
+231,videosuz,video9802,who does a woman dance behind?,boy,who,140,man,0.0,0.0,0.0,1.0
+231,dogru_video,video9802,who does a woman dance behind?,boy,who,140,man,0.0,0.0,0.0,1.0
+231,top1,video9802,who does a woman dance behind?,boy,who,140,man with guitar,0.0,0.0,0.0,0.0
+231,top3,video9802,who does a woman dance behind?,boy,who,140,man,0.0,0.0,0.0,1.0
+232,videosuz,video7137,who is on stage covered in whipped cream?,man,who,2,Drew Barrymore,0.0,0.0,0.0,0.0
+232,dogru_video,video7137,who is on stage covered in whipped cream?,man,who,2,man,1.0,1.0,1.0,1.0
+232,top1,video7137,who is on stage covered in whipped cream?,man,who,2,man in plaid shirt,0.0,1.0,1.0,0.0
+232,top3,video7137,who is on stage covered in whipped cream?,man,who,2,man,1.0,1.0,1.0,1.0
+233,videosuz,video8741,what is shots of the forbidden city mostly of stone dragons doing?,decorate,what,1,Nothing,0.0,0.0,0.0,0.0
+233,dogru_video,video8741,what is shots of the forbidden city mostly of stone dragons doing?,decorate,what,1,standing,0.0,0.0,0.0,0.0
+233,top1,video8741,what is shots of the forbidden city mostly of stone dragons doing?,decorate,what,1,standing,0.0,0.0,0.0,0.0
+233,top3,video8741,what is shots of the forbidden city mostly of stone dragons doing?,decorate,what,1,standing,0.0,0.0,0.0,0.0
+234,videosuz,video7968,who slices garlic and broccoli into smaller pieces on a cooking show?,man,who,3,Chef Gordon Ramsay,0.0,0.0,0.0,0.0
+234,dogru_video,video7968,who slices garlic and broccoli into smaller pieces on a cooking show?,man,who,3,hughes,0.0,0.0,0.0,0.0
+234,top1,video7968,who slices garlic and broccoli into smaller pieces on a cooking show?,man,who,3,man,1.0,1.0,1.0,1.0
+234,top3,video7968,who slices garlic and broccoli into smaller pieces on a cooking show?,man,who,3,man in green shirt,0.0,1.0,1.0,0.0
+235,videosuz,video8049,what is a person playing baseball in?,field,what,1,field,1.0,1.0,1.0,1.0
+235,dogru_video,video8049,what is a person playing baseball in?,field,what,1,field,1.0,1.0,1.0,1.0
+235,top1,video8049,what is a person playing baseball in?,field,what,1,field,1.0,1.0,1.0,1.0
+235,top3,video8049,what is a person playing baseball in?,field,what,1,field,1.0,1.0,1.0,1.0
+236,videosuz,video8240,what is a woman giving to girl?,massage,what,77,gift,0.0,0.0,0.0,0.0
+236,dogru_video,video8240,what is a woman giving to girl?,massage,what,77,massage,1.0,1.0,1.0,1.0
+236,top1,video8240,what is a woman giving to girl?,massage,what,77,nothing,0.0,0.0,0.0,0.0
+236,top3,video8240,what is a woman giving to girl?,massage,what,77,book,0.0,0.0,0.0,0.0
+237,videosuz,video8443,who stays on the groud while another one resumes a position on top of him?,wrestler,who,1,The one who is on the ground.,0.0,0.0,0.0,0.0
+237,dogru_video,video8443,who stays on the groud while another one resumes a position on top of him?,wrestler,who,1,Valencia,0.0,0.0,0.0,0.0
+237,top1,video8443,who stays on the groud while another one resumes a position on top of him?,wrestler,who,1,Valencia,0.0,0.0,0.0,0.0
+237,top3,video8443,who stays on the groud while another one resumes a position on top of him?,wrestler,who,1,Valencia,0.0,0.0,0.0,0.0
+238,videosuz,video8801,what is the guy in the middle just finished his you tube video and doing?,plug,what,1,smiling,0.0,0.0,0.0,0.0
+238,dogru_video,video8801,what is the guy in the middle just finished his you tube video and doing?,plug,what,1,no,0.0,0.0,0.0,0.0
+238,top1,video8801,what is the guy in the middle just finished his you tube video and doing?,plug,what,1,no,0.0,0.0,0.0,0.0
+238,top3,video8801,what is the guy in the middle just finished his you tube video and doing?,plug,what,1,nothing,0.0,0.0,0.0,0.0
+239,videosuz,video9338,what is a young child doing?,dig,what,1,playing,0.0,0.0,0.0,0.0
+239,dogru_video,video9338,what is a young child doing?,dig,what,1,digging,0.0,0.0,1.0,1.0
+239,top1,video9338,what is a young child doing?,dig,what,1,digging,0.0,0.0,1.0,1.0
+239,top3,video9338,what is a young child doing?,dig,what,1,digging,0.0,0.0,1.0,1.0
+240,videosuz,video9809,how many men are having a discussion next to a cool green motorcycle?,two,how,11,0,0.0,0.0,0.0,0.0
+240,dogru_video,video9809,how many men are having a discussion next to a cool green motorcycle?,two,how,11,2,0.0,0.0,0.0,1.0
+240,top1,video9809,how many men are having a discussion next to a cool green motorcycle?,two,how,11,0,0.0,0.0,0.0,0.0
+240,top3,video9809,how many men are having a discussion next to a cool green motorcycle?,two,how,11,0,0.0,0.0,0.0,0.0
+241,videosuz,video8423,what does someone apply makeup to?,face,what,38,face,1.0,1.0,1.0,1.0
+241,dogru_video,video8423,what does someone apply makeup to?,face,what,38,face,1.0,1.0,1.0,1.0
+241,top1,video8423,what does someone apply makeup to?,face,what,38,face,1.0,1.0,1.0,1.0
+241,top3,video8423,what does someone apply makeup to?,face,what,38,face,1.0,1.0,1.0,1.0
+242,videosuz,video7838,what is man doing?,tell,what,8,standing,0.0,0.0,0.0,0.0
+242,dogru_video,video7838,what is man doing?,tell,what,8,talking,0.0,0.0,0.0,0.0
+242,top1,video7838,what is man doing?,tell,what,8,talking,0.0,0.0,0.0,0.0
+242,top3,video7838,what is man doing?,tell,what,8,talking,0.0,0.0,0.0,0.0
+243,videosuz,video9131,what does asian people being silly face while on?,sidewalk,what,2,social media,0.0,0.0,0.0,0.0
+243,dogru_video,video9131,what does asian people being silly face while on?,sidewalk,what,2,street,0.0,0.0,0.0,1.0
+243,top1,video9131,what does asian people being silly face while on?,sidewalk,what,2,stage,0.0,0.0,0.0,0.0
+243,top3,video9131,what does asian people being silly face while on?,sidewalk,what,2,street,0.0,0.0,0.0,1.0
+244,videosuz,video9022,who adds a few threads of saffron to a bowl of yellow soup in a white bowl?,woman,who,1,The chef,0.0,0.0,0.0,0.0
+244,dogru_video,video9022,who adds a few threads of saffron to a bowl of yellow soup in a white bowl?,woman,who,1,woman,1.0,1.0,1.0,1.0
+244,top1,video9022,who adds a few threads of saffron to a bowl of yellow soup in a white bowl?,woman,who,1,woman,1.0,1.0,1.0,1.0
+244,top3,video9022,who adds a few threads of saffron to a bowl of yellow soup in a white bowl?,woman,who,1,a woman,1.0,1.0,1.0,1.0
+245,videosuz,video7232,how many people are talking while playing a video game with the simpsons?,two,how,151,2,0.0,0.0,0.0,1.0
+245,dogru_video,video7232,how many people are talking while playing a video game with the simpsons?,two,how,151,0,0.0,0.0,0.0,0.0
+245,top1,video7232,how many people are talking while playing a video game with the simpsons?,two,how,151,0,0.0,0.0,0.0,0.0
+245,top3,video7232,how many people are talking while playing a video game with the simpsons?,two,how,151,0,0.0,0.0,0.0,0.0
+246,videosuz,video9021,who is talking about a game?,man,who,13,Player,0.0,0.0,0.0,0.0
+246,dogru_video,video9021,who is talking about a game?,man,who,13,man in red shirt,0.0,1.0,1.0,1.0
+246,top1,video9021,who is talking about a game?,man,who,13,no one,0.0,0.0,0.0,0.0
+246,top3,video9021,who is talking about a game?,man,who,13,dennis eckersley,0.0,0.0,0.0,0.0
+247,videosuz,video8327,what is a horse standing in a barn a horse is jumping over a fence a horse is standing in?,snow,what,1,barn,0.0,0.0,0.0,0.0
+247,dogru_video,video8327,what is a horse standing in a barn a horse is jumping over a fence a horse is standing in?,snow,what,1,barn,0.0,0.0,0.0,0.0
+247,top1,video8327,what is a horse standing in a barn a horse is jumping over a fence a horse is standing in?,snow,what,1,barn,0.0,0.0,0.0,0.0
+247,top3,video8327,what is a horse standing in a barn a horse is jumping over a fence a horse is standing in?,snow,what,1,barn,0.0,0.0,0.0,0.0
+248,videosuz,video8248,what places in very attractively in the sky view of the china?,beautiful,what,1,Beijing,0.0,0.0,0.0,0.0
+248,dogru_video,video8248,what places in very attractively in the sky view of the china?,beautiful,what,1,none,0.0,0.0,0.0,0.0
+248,top1,video8248,what places in very attractively in the sky view of the china?,beautiful,what,1,none,0.0,0.0,0.0,0.0
+248,top3,video8248,what places in very attractively in the sky view of the china?,beautiful,what,1,mountains,0.0,0.0,0.0,0.0
+249,videosuz,video8812,what addresses a social problem?,song,what,2,Policy,0.0,0.0,0.0,0.0
+249,dogru_video,video8812,what addresses a social problem?,song,what,2,painting,0.0,0.0,0.0,0.0
+249,top1,video8812,what addresses a social problem?,song,what,2,one direction,0.0,0.0,0.0,0.0
+249,top3,video8812,what addresses a social problem?,song,what,2,Video 3,0.0,0.0,0.0,0.0
+250,videosuz,video8752,who is giving news on marvel and showing previews of a movie?,lady,who,33,Marvel Studios,0.0,0.0,0.0,0.0
+250,dogru_video,video8752,who is giving news on marvel and showing previews of a movie?,lady,who,33,avengers news,0.0,0.0,0.0,0.0
+250,top1,video8752,who is giving news on marvel and showing previews of a movie?,lady,who,33,no one,0.0,0.0,0.0,0.0
+250,top3,video8752,who is giving news on marvel and showing previews of a movie?,lady,who,33,no one,0.0,0.0,0.0,0.0
+251,videosuz,video7563,what is guy doing?,speak,what,4,standing,0.0,0.0,0.0,0.0
+251,dogru_video,video7563,what is guy doing?,speak,what,4,talking,0.0,0.0,0.0,1.0
+251,top1,video7563,what is guy doing?,speak,what,4,talking,0.0,0.0,0.0,1.0
+251,top3,video7563,what is guy doing?,speak,what,4,talking,0.0,0.0,0.0,1.0
+252,videosuz,video7228,what is guy doing?,play,what,12,standing,0.0,0.0,0.0,0.0
+252,dogru_video,video7228,what is guy doing?,play,what,12,playing guitar,0.0,0.0,1.0,0.0
+252,top1,video7228,what is guy doing?,play,what,12,playing guitar,0.0,0.0,1.0,0.0
+252,top3,video7228,what is guy doing?,play,what,12,playing guitar,0.0,0.0,1.0,0.0
+253,videosuz,video8302,what is a man doing?,talk,what,60,standing,0.0,0.0,0.0,0.0
+253,dogru_video,video8302,what is a man doing?,talk,what,60,eating,0.0,0.0,0.0,0.0
+253,top1,video8302,what is a man doing?,talk,what,60,standing,0.0,0.0,0.0,0.0
+253,top3,video8302,what is a man doing?,talk,what,60,eating,0.0,0.0,0.0,0.0
+254,videosuz,video8122,who are action packed?,super,who,375,"People who enjoy thrilling, fast-paced activities or media",0.0,0.0,0.0,0.0
+254,dogru_video,video8122,who are action packed?,super,who,375,captain america,0.0,0.0,0.0,0.0
+254,top1,video8122,who are action packed?,super,who,375,not sure,0.0,0.0,0.0,0.0
+254,top3,video8122,who are action packed?,super,who,375,no one,0.0,0.0,0.0,0.0
+255,videosuz,video7695,what is a man doing?,wear,what,11,standing,0.0,0.0,0.0,0.0
+255,dogru_video,video7695,what is a man doing?,wear,what,11,cooking,0.0,0.0,0.0,0.0
+255,top1,video7695,what is a man doing?,wear,what,11,cooking,0.0,0.0,0.0,0.0
+255,top3,video7695,what is a man doing?,wear,what,11,cooking,0.0,0.0,0.0,0.0
+256,videosuz,video8794,what is a man doing?,explain,what,16,standing,0.0,0.0,0.0,0.0
+256,dogru_video,video8794,what is a man doing?,explain,what,16,dancing,0.0,0.0,0.0,0.0
+256,top1,video8794,what is a man doing?,explain,what,16,sitting,0.0,0.0,0.0,0.0
+256,top3,video8794,what is a man doing?,explain,what,16,standing,0.0,0.0,0.0,0.0
+257,videosuz,video8118,what are asian women washing their air in?,stream,what,4,No one is washing air.,0.0,0.0,0.0,0.0
+257,dogru_video,video8118,what are asian women washing their air in?,stream,what,4,river,0.0,0.0,0.0,0.0
+257,top1,video8118,what are asian women washing their air in?,stream,what,4,water,0.0,0.0,0.0,0.0
+257,top3,video8118,what are asian women washing their air in?,stream,what,4,water,0.0,0.0,0.0,0.0
+258,videosuz,video9231,what are two young girls doing?,play,what,1,playing,0.0,0.0,1.0,1.0
+258,dogru_video,video9231,what are two young girls doing?,play,what,1,playing with dolls,0.0,0.0,1.0,1.0
+258,top1,video9231,what are two young girls doing?,play,what,1,playing with dolls,0.0,0.0,1.0,1.0
+258,top3,video9231,what are two young girls doing?,play,what,1,shopping,0.0,0.0,0.0,0.0
+259,videosuz,video9238,who dances?,elevator,who,1,people,0.0,0.0,0.0,0.0
+259,dogru_video,video9238,who dances?,elevator,who,1,woman,0.0,0.0,0.0,0.0
+259,top1,video9238,who dances?,elevator,who,1,woman,0.0,0.0,0.0,0.0
+259,top3,video9238,who dances?,elevator,who,1,man in yellow shirt,0.0,0.0,0.0,0.0
+260,videosuz,video9575,what does a woman with red hair talk in a room with books on?,book,what,1,She talks about books.,0.0,0.0,1.0,0.0
+260,dogru_video,video9575,what does a woman with red hair talk in a room with books on?,book,what,1,join us!,0.0,0.0,0.0,0.0
+260,top1,video9575,what does a woman with red hair talk in a room with books on?,book,what,1,join us!,0.0,0.0,0.0,0.0
+260,top3,video9575,what does a woman with red hair talk in a room with books on?,book,what,1,join us!,0.0,0.0,0.0,0.0
+261,videosuz,video8810,when does a young woman sing?,stage,when,6,when she wants to,0.0,0.0,0.0,0.0
+261,dogru_video,video8810,when does a young woman sing?,stage,when,6,0.1 seconds,0.0,0.0,0.0,0.0
+261,top1,video8810,when does a young woman sing?,stage,when,6,0.1 seconds,0.0,0.0,0.0,0.0
+261,top3,video8810,when does a young woman sing?,stage,when,6,0.3 seconds,0.0,0.0,0.0,0.0
+262,videosuz,video9801,who is crying?,lady,who,1,no one,0.0,0.0,0.0,0.0
+262,dogru_video,video9801,who is crying?,lady,who,1,girl,0.0,0.0,0.0,1.0
+262,top1,video9801,who is crying?,lady,who,1,girl,0.0,0.0,0.0,1.0
+262,top3,video9801,who is crying?,lady,who,1,girl,0.0,0.0,0.0,1.0
+263,videosuz,video7972,who jumps into the water on minecraft?,person,who,200,Player,0.0,0.0,0.0,1.0
+263,dogru_video,video7972,who jumps into the water on minecraft?,person,who,200,player,0.0,0.0,0.0,1.0
+263,top1,video7972,who jumps into the water on minecraft?,person,who,200,player,0.0,0.0,0.0,1.0
+263,top3,video7972,who jumps into the water on minecraft?,person,who,200,player,0.0,0.0,0.0,1.0
+264,videosuz,video7346,what did a collection of videos set in?,collage,what,1,space,0.0,0.0,0.0,0.0
+264,dogru_video,video7346,what did a collection of videos set in?,collage,what,1,home,0.0,0.0,0.0,0.0
+264,top1,video7346,what did a collection of videos set in?,collage,what,1,home,0.0,0.0,0.0,0.0
+264,top3,video7346,what did a collection of videos set in?,collage,what,1,different settings,0.0,0.0,0.0,0.0
+265,videosuz,video9225,what is a celebrity speaking in?,microphone,what,7,Speech,0.0,0.0,0.0,0.0
+265,dogru_video,video9225,what is a celebrity speaking in?,microphone,what,7,microphone,1.0,1.0,1.0,0.0
+265,top1,video9225,what is a celebrity speaking in?,microphone,what,7,hindi,0.0,0.0,0.0,0.0
+265,top3,video9225,what is a celebrity speaking in?,microphone,what,7,video 1,0.0,0.0,0.0,0.0
+266,videosuz,video7348,who talks about how to beautify a baby?,girl,who,4,Mother,0.0,0.0,0.0,0.0
+266,dogru_video,video7348,who talks about how to beautify a baby?,girl,who,4,woman,0.0,0.0,0.0,1.0
+266,top1,video7348,who talks about how to beautify a baby?,girl,who,4,woman,0.0,0.0,0.0,1.0
+266,top3,video7348,who talks about how to beautify a baby?,girl,who,4,none,0.0,0.0,0.0,0.0
+267,videosuz,video9250,what does a video blogger describe?,blouse,what,1,A person who creates and shares videos on a blog,0.0,0.0,0.0,0.0
+267,dogru_video,video9250,what does a video blogger describe?,blouse,what,1,socks,0.0,0.0,0.0,0.0
+267,top1,video9250,what does a video blogger describe?,blouse,what,1,socks,0.0,0.0,0.0,0.0
+267,top3,video9250,what does a video blogger describe?,blouse,what,1,clothing,0.0,0.0,0.0,1.0
+268,videosuz,video7795,what is a man ina wet suit doing?,push,what,1,diving,0.0,0.0,0.0,0.0
+268,dogru_video,video7795,what is a man ina wet suit doing?,push,what,1,windsurfing,0.0,0.0,0.0,0.0
+268,top1,video7795,what is a man ina wet suit doing?,push,what,1,windsurfing,0.0,0.0,0.0,0.0
+268,top3,video7795,what is a man ina wet suit doing?,push,what,1,surfing,0.0,0.0,0.0,0.0
+269,videosuz,video7569,what is shown?,screen,what,2,A person holding a phone.,0.0,0.0,0.0,0.0
+269,dogru_video,video7569,what is shown?,screen,what,2,girl singing,0.0,0.0,0.0,0.0
+269,top1,video7569,what is shown?,screen,what,2,people in a city street,0.0,0.0,0.0,0.0
+269,top3,video7569,what is shown?,screen,what,2,people singing,0.0,0.0,0.0,0.0
+270,videosuz,video8677,what does a woman discuss while images of a little mermaid cake are shown?,cupcake,what,1,cake decorating,0.0,0.0,0.0,0.0
+270,dogru_video,video8677,what does a woman discuss while images of a little mermaid cake are shown?,cupcake,what,1,nothing,0.0,0.0,0.0,0.0
+270,top1,video8677,what does a woman discuss while images of a little mermaid cake are shown?,cupcake,what,1,nothing,0.0,0.0,0.0,0.0
+270,top3,video8677,what does a woman discuss while images of a little mermaid cake are shown?,cupcake,what,1,nothing,0.0,0.0,0.0,0.0
+271,videosuz,video7027,what is a screen with a man doing?,sit,what,313,TV,0.0,0.0,0.0,0.0
+271,dogru_video,video7027,what is a screen with a man doing?,sit,what,313,ted2,0.0,0.0,0.0,0.0
+271,top1,video7027,what is a screen with a man doing?,sit,what,313,screen with man doing nothing,0.0,0.0,0.0,0.0
+271,top3,video7027,what is a screen with a man doing?,sit,what,313,video 1,0.0,0.0,0.0,0.0
+272,videosuz,video9530,what is a man doing?,explain,what,29,standing,0.0,0.0,0.0,0.0
+272,dogru_video,video9530,what is a man doing?,explain,what,29,standing,0.0,0.0,0.0,0.0
+272,top1,video9530,what is a man doing?,explain,what,29,walking,0.0,0.0,0.0,0.0
+272,top3,video9530,what is a man doing?,explain,what,29,driving,0.0,0.0,0.0,0.0
+273,videosuz,video7560,what is a person s hands are shown doing?,create,what,1,action,0.0,0.0,0.0,0.0
+273,dogru_video,video7560,what is a person s hands are shown doing?,create,what,1,wrapping magnets around finger,0.0,0.0,0.0,0.0
+273,top1,video7560,what is a person s hands are shown doing?,create,what,1,wrapping magnets around finger,0.0,0.0,0.0,0.0
+273,top3,video7560,what is a person s hands are shown doing?,create,what,1,crafting,0.0,0.0,0.0,1.0
+274,videosuz,video7558,when are people?,stage,when,74,now,0.0,0.0,0.0,0.0
+274,dogru_video,video7558,when are people?,stage,when,74,on stage,0.0,1.0,1.0,1.0
+274,top1,video7558,when are people?,stage,when,74,now,0.0,0.0,0.0,0.0
+274,top3,video7558,when are people?,stage,when,74,always,0.0,0.0,0.0,0.0
+275,videosuz,video7822,what is a woman going up in?,stair,what,1,stairs,0.0,0.0,1.0,1.0
+275,dogru_video,video7822,what is a woman going up in?,stair,what,1,staircase,0.0,0.0,0.0,1.0
+275,top1,video7822,what is a woman going up in?,stair,what,1,staircase,0.0,0.0,0.0,1.0
+275,top3,video7822,what is a woman going up in?,stair,what,1,stairs,0.0,0.0,1.0,1.0
+276,videosuz,video8920,who is screaming on christmas?,child,who,1,Santa Claus,0.0,0.0,0.0,0.0
+276,dogru_video,video8920,who is screaming on christmas?,child,who,1,grinch,0.0,0.0,0.0,0.0
+276,top1,video8920,who is screaming on christmas?,child,who,1,grinch,0.0,0.0,0.0,0.0
+276,top3,video8920,who is screaming on christmas?,child,who,1,man in red hat,0.0,0.0,0.0,0.0
+277,videosuz,video9687,what is a man doing?,cut,what,1,standing,0.0,0.0,0.0,0.0
+277,dogru_video,video9687,what is a man doing?,cut,what,1,peeling lobster,0.0,0.0,0.0,0.0
+277,top1,video9687,what is a man doing?,cut,what,1,peeling lobster,0.0,0.0,0.0,0.0
+277,top3,video9687,what is a man doing?,cut,what,1,cooking,0.0,0.0,0.0,0.0
+278,videosuz,video8791,what is a person doing?,demonstrate,what,6,standing,0.0,0.0,0.0,0.0
+278,dogru_video,video8791,what is a person doing?,demonstrate,what,6,painting nails,0.0,0.0,0.0,0.0
+278,top1,video8791,what is a person doing?,demonstrate,what,6,applying lipstick,0.0,0.0,0.0,0.0
+278,top3,video8791,what is a person doing?,demonstrate,what,6,painting nails,0.0,0.0,0.0,0.0
+279,videosuz,video9837,who is trying to kill his enemies in the online game?,man,who,1,No one is trying to kill enemies in the online,0.0,0.0,0.0,0.0
+279,dogru_video,video9837,who is trying to kill his enemies in the online game?,man,who,1,player,0.0,0.0,0.0,0.0
+279,top1,video9837,who is trying to kill his enemies in the online game?,man,who,1,player,0.0,0.0,0.0,0.0
+279,top3,video9837,who is trying to kill his enemies in the online game?,man,who,1,player,0.0,0.0,0.0,0.0
+280,videosuz,video9241,who is making a girl laugh?,boy,who,10,The boy,1.0,1.0,1.0,1.0
+280,dogru_video,video9241,who is making a girl laugh?,boy,who,10,boy,1.0,1.0,1.0,1.0
+280,top1,video9241,who is making a girl laugh?,boy,who,10,girl,0.0,0.0,0.0,0.0
+280,top3,video9241,who is making a girl laugh?,boy,who,10,man,0.0,0.0,0.0,1.0
+281,videosuz,video7371,how many men are standing in a hallway talking about old television shows?,two,how,1,0,0.0,0.0,0.0,0.0
+281,dogru_video,video7371,how many men are standing in a hallway talking about old television shows?,two,how,1,3,0.0,0.0,0.0,0.0
+281,top1,video7371,how many men are standing in a hallway talking about old television shows?,two,how,1,3,0.0,0.0,0.0,0.0
+281,top3,video7371,how many men are standing in a hallway talking about old television shows?,two,how,1,2,0.0,0.0,0.0,1.0
+282,videosuz,video7543,what is a man doing?,roll,what,1,standing,0.0,0.0,0.0,0.0
+282,dogru_video,video7543,what is a man doing?,roll,what,1,fishing,0.0,0.0,0.0,0.0
+282,top1,video7543,what is a man doing?,roll,what,1,fishing,0.0,0.0,0.0,0.0
+282,top3,video7543,what is a man doing?,roll,what,1,fishing,0.0,0.0,0.0,0.0
+283,videosuz,video7755,who is talking about news?,man,who,64,Reporter,0.0,0.0,0.0,1.0
+283,dogru_video,video7755,who is talking about news?,man,who,64,no one,0.0,0.0,0.0,0.0
+283,top1,video7755,who is talking about news?,man,who,64,man,1.0,1.0,1.0,1.0
+283,top3,video7755,who is talking about news?,man,who,64,rusty houser,0.0,0.0,0.0,0.0
+284,videosuz,video8653,what are the couples romance in?,car,what,3,romance,0.0,0.0,0.0,0.0
+284,dogru_video,video8653,what are the couples romance in?,car,what,3,movie clip,0.0,0.0,0.0,0.0
+284,top1,video8653,what are the couples romance in?,car,what,3,not a question,0.0,0.0,0.0,0.0
+284,top3,video8653,what are the couples romance in?,car,what,3,different movies,0.0,0.0,0.0,0.0
+285,videosuz,video8817,what are 3d rugby players doing?,move,what,2,Playing rugby in 3D space,0.0,0.0,0.0,0.0
+285,dogru_video,video8817,what are 3d rugby players doing?,move,what,2,playing,0.0,0.0,0.0,0.0
+285,top1,video8817,what are 3d rugby players doing?,move,what,2,playing,0.0,0.0,0.0,0.0
+285,top3,video8817,what are 3d rugby players doing?,move,what,2,playing,0.0,0.0,0.0,0.0
+286,videosuz,video9489,what is this is a music video doing?,show,what,330,performing,0.0,0.0,0.0,0.0
+286,dogru_video,video9489,what is this is a music video doing?,show,what,330,dancing,0.0,0.0,0.0,0.0
+286,top1,video9489,what is this is a music video doing?,show,what,330,no,0.0,0.0,0.0,0.0
+286,top3,video9489,what is this is a music video doing?,show,what,330,no,0.0,0.0,0.0,0.0
+287,videosuz,video8948,what are two men with weapons doing?,talk,what,1,fighting,0.0,0.0,0.0,0.0
+287,dogru_video,video8948,what are two men with weapons doing?,talk,what,1,fighting,0.0,0.0,0.0,0.0
+287,top1,video8948,what are two men with weapons doing?,talk,what,1,fighting,0.0,0.0,0.0,0.0
+287,top3,video8948,what are two men with weapons doing?,talk,what,1,talking,0.0,0.0,1.0,1.0
+288,videosuz,video8945,what does people standing on a glass observation deck and a man wearing a west coast label?,shirt,what,3,It’s a reference to the “Glass Elevator,0.0,0.0,0.0,0.0
+288,dogru_video,video8945,what does people standing on a glass observation deck and a man wearing a west coast label?,shirt,what,3,running man,0.0,0.0,0.0,0.0
+288,top1,video8945,what does people standing on a glass observation deck and a man wearing a west coast label?,shirt,what,3,no,0.0,0.0,0.0,0.0
+288,top3,video8945,what does people standing on a glass observation deck and a man wearing a west coast label?,shirt,what,3,video 3,0.0,0.0,0.0,0.0
+289,videosuz,video8573,what is a man doing?,talk,what,54,standing,0.0,0.0,0.0,0.0
+289,dogru_video,video8573,what is a man doing?,talk,what,54,singing,0.0,0.0,0.0,0.0
+289,top1,video8573,what is a man doing?,talk,what,54,singing,0.0,0.0,0.0,0.0
+289,top3,video8573,what is a man doing?,talk,what,54,singing,0.0,0.0,0.0,0.0
+290,videosuz,video9795,what is description of an animated video game doing?,progress,what,56,Entertainment,0.0,0.0,0.0,0.0
+290,dogru_video,video9795,what is description of an animated video game doing?,progress,what,56,playing,0.0,0.0,0.0,0.0
+290,top1,video9795,what is description of an animated video game doing?,progress,what,56,click my eye to subscribe,0.0,0.0,0.0,0.0
+290,top3,video9795,what is description of an animated video game doing?,progress,what,56,no video game,0.0,0.0,0.0,0.0
+291,videosuz,video7163,what is a young man doing?,touch,what,6,standing,0.0,0.0,0.0,0.0
+291,dogru_video,video7163,what is a young man doing?,touch,what,6,sitting,0.0,0.0,0.0,0.0
+291,top1,video7163,what is a young man doing?,touch,what,6,dancing,0.0,0.0,0.0,0.0
+291,top3,video7163,what is a young man doing?,touch,what,6,dancing,0.0,0.0,0.0,0.0
+292,videosuz,video8934,what is there are cars doing?,drive,what,2,driving,0.0,0.0,1.0,1.0
+292,dogru_video,video8934,what is there are cars doing?,drive,what,2,driving,0.0,0.0,1.0,1.0
+292,top1,video8934,what is there are cars doing?,drive,what,2,driving,0.0,0.0,1.0,1.0
+292,top3,video8934,what is there are cars doing?,drive,what,2,driving,0.0,0.0,1.0,1.0
+293,videosuz,video9832,what is someone playing?,game,what,3,game,1.0,1.0,1.0,1.0
+293,dogru_video,video9832,what is someone playing?,game,what,3,video game,0.0,1.0,1.0,1.0
+293,top1,video9832,what is someone playing?,game,what,3,video game,0.0,1.0,1.0,1.0
+293,top3,video9832,what is someone playing?,game,what,3,video game,0.0,1.0,1.0,1.0
+294,videosuz,video9879,who sings for judges?,girl,who,25,No one sings for judges.,0.0,0.0,0.0,0.0
+294,dogru_video,video9879,who sings for judges?,girl,who,25,kids,0.0,0.0,0.0,0.0
+294,top1,video9879,who sings for judges?,girl,who,25,contestant,0.0,0.0,0.0,0.0
+294,top3,video9879,who sings for judges?,girl,who,25,contestant,0.0,0.0,0.0,0.0
+295,videosuz,video8336,what sings?,choir,what,2,sings,0.0,0.0,0.0,0.0
+295,dogru_video,video8336,what sings?,choir,what,2,choir,1.0,1.0,1.0,1.0
+295,top1,video8336,what sings?,choir,what,2,women,0.0,0.0,0.0,0.0
+295,top3,video8336,what sings?,choir,what,2,singers,0.0,0.0,0.0,0.0
+296,videosuz,video8476,what is group of doing?,win,what,1,Grouping,0.0,0.0,0.0,0.0
+296,dogru_video,video8476,what is group of doing?,win,what,1,celebrating,0.0,0.0,0.0,0.0
+296,top1,video8476,what is group of doing?,win,what,1,celebrating,0.0,0.0,0.0,0.0
+296,top3,video8476,what is group of doing?,win,what,1,celebrating,0.0,0.0,0.0,0.0
+297,videosuz,video7828,what does a young man in a suit jacket speak to from behind a laptop while holding a microphone?,audience,what,1,podcast,0.0,0.0,0.0,0.0
+297,dogru_video,video7828,what does a young man in a suit jacket speak to from behind a laptop while holding a microphone?,audience,what,1,audience,1.0,1.0,1.0,1.0
+297,top1,video7828,what does a young man in a suit jacket speak to from behind a laptop while holding a microphone?,audience,what,1,audience,1.0,1.0,1.0,1.0
+297,top3,video7828,what does a young man in a suit jacket speak to from behind a laptop while holding a microphone?,audience,what,1,audience,1.0,1.0,1.0,1.0
+298,videosuz,video8301,what are two men talking about?,something,what,20,Not specified,0.0,0.0,0.0,0.0
+298,dogru_video,video8301,what are two men talking about?,something,what,20,nothing,0.0,0.0,0.0,0.0
+298,top1,video8301,what are two men talking about?,something,what,20,skin condition,0.0,0.0,0.0,0.0
+298,top3,video8301,what are two men talking about?,something,what,20,nothing,0.0,0.0,0.0,0.0
+299,videosuz,video7209,who is driving a car on an empty road?,person,who,21,no one,0.0,0.0,0.0,0.0
+299,dogru_video,video7209,who is driving a car on an empty road?,person,who,21,man,0.0,0.0,0.0,1.0
+299,top1,video7209,who is driving a car on an empty road?,person,who,21,man,0.0,0.0,0.0,1.0
+299,top3,video7209,who is driving a car on an empty road?,person,who,21,man in black shirt,0.0,0.0,0.0,0.0

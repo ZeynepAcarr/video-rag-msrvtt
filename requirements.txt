@@ -1,0 +1,15 @@
+# Google Colab (T4 GPU) üzerinde test edildi.
+torch
+transformers>=4.57
+accelerate
+open_clip_torch
+faiss-cpu
+huggingface_hub
+opencv-python
+pandas
+numpy
+matplotlib
+pillow
+tqdm
+nltk
+gradio

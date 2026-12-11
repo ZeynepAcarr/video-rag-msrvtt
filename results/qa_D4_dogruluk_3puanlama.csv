@@ -1,0 +1,5 @@
+Koşul,Tam eşleşme,Kök eşleşme,LLM-judge,%95 GA (judge)
+Videosuz,3.3,7.0,13.3,"[9.7, 17.3]"
+Doğru video,17.7,28.3,34.3,"[29.3, 39.7]"
+Top-1 (arama),15.0,25.3,30.3,"[25.3, 35.3]"
+Top-3 (arama),10.7,24.3,28.3,"[23.3, 33.3]"
